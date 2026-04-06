@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cities | Dar &amp; Co</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f3f3f6",
+                    "surface-bright": "#f9f9fc",
+                    "on-error": "#ffffff",
+                    "surface-container": "#eeeef0",
+                    "primary-fixed-dim": "#95d1ce",
+                    "secondary-fixed-dim": "#e9c176",
+                    "background": "#f9f9fc",
+                    "primary-fixed": "#b1eeea",
+                    "primary": "#003331",
+                    "on-background": "#1a1c1e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#7ebab7",
+                    "primary-container": "#004b49",
+                    "on-surface-variant": "#3f4948",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#261900",
+                    "on-tertiary-fixed-variant": "#4f4537",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#785a1a",
+                    "on-primary-fixed-variant": "#084f4d",
+                    "secondary-fixed": "#ffdea5",
+                    "secondary-container": "#fed488",
+                    "surface-tint": "#2a6865",
+                    "surface-dim": "#dadadc",
+                    "inverse-primary": "#95d1ce",
+                    "surface-variant": "#e2e2e5",
+                    "surface": "#f9f9fc",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#00201f",
+                    "inverse-surface": "#2f3133",
+                    "tertiary-fixed": "#f0e0cc",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#221a0e",
+                    "inverse-on-surface": "#f0f0f3",
+                    "surface-container-high": "#e8e8ea",
+                    "outline": "#707978",
+                    "tertiary-fixed-dim": "#d3c4b1",
+                    "on-surface": "#1a1c1e",
+                    "tertiary-container": "#4b4133",
+                    "secondary": "#775a19",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#342b1e",
+                    "surface-container-highest": "#e2e2e5",
+                    "outline-variant": "#bfc8c7",
+                    "on-tertiary-container": "#bbad9b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .text-editorial { letter-spacing: -0.02em; }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-12 h-20 bg-white/60 dark:bg-emerald-950/60 backdrop-blur-md">
+<div class="text-2xl font-bold tracking-tight text-emerald-900 dark:text-emerald-50">Dar &amp; Co</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300 font-body" href="#">For Sale</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300 font-body" href="#">For Rent</a>
+<a class="text-emerald-900 dark:text-emerald-100 font-bold border-b-2 border-emerald-900 font-body" href="/cities">Cities</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300 font-body" href="#">Types</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300 font-body" href="#">Why Choose Us</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden lg:block px-6 py-2.5 bg-primary text-on-primary rounded-full font-semibold hover:opacity-90 transition-all active:scale-95 duration-200">Submit Your Property</button>
+<div class="flex items-center gap-3 text-emerald-900">
+<span class="material-symbols-outlined cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined cursor-pointer" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="px-12 py-24 flex flex-col md:flex-row items-end gap-12">
+<div class="w-full md:w-1/2">
+<h1 class="text-6xl md:text-8xl font-extrabold text-primary text-editorial mb-8">Architectural <br/>Havens.</h1>
+<p class="text-xl text-on-surface-variant max-w-md leading-relaxed">
+                    A curated journey through Morocco's most prestigious locales, from the red walls of Marrakech to the coastal tranquility of Agadir.
+                </p>
+</div>
+<div class="w-full md:w-1/2 flex justify-end">
+<div class="aspect-[4/3] w-full bg-surface-container-high rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Luxurious Moroccan riad courtyard with turquoise pool, ornate tilework, and lush palm trees under soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK_-cfEpuV6SwGCdgDlIgHs4j3Ydjp1P-q6_AHTgqC7gogtTvDZfCNmHQizdKZ-IzIkf5LhyUV4MwA6or92e6yS6HajslYmF7PDNDSmnkxTh8BezfXkCDu3q_XcL1Sj6nIXaN7SkvZaHJNd4Jbdok7i7YqPNQzdJ8k4_AyDrRUTFONC1j-q82WI56F7vtfQ7qsP7THmEpFtR9a2YRInV3oOt14HvJFZ4UoejDUsshn3w44Wbw2eB0AjEbRJbIbvsCZBR8QuREvWWA"/>
+</div>
+</div>
+</section>
+<!-- Active Cities Section -->
+<section class="px-12 py-20 bg-surface-container-low">
+<div class="flex flex-col gap-16">
+<!-- Marrakech Hero Card (Asymmetric) -->
+<div class="relative flex flex-col md:flex-row items-center gap-12 md:gap-0">
+<a class="w-full md:w-2/3 aspect-[16/9] rounded-xl overflow-hidden group shadow-lg z-10" href="/cities/marrakech">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Wide shot of Marrakech city at sunset with the Koutoubia Mosque minaret in the background and warm orange sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOmoX8--TU4gFGB4Nby5A3Eq8MU9GDkZHGrtaj92bwnZg5Y9CBvVfgOo1U5IB4Q1UaUH_XJPkrEvKwvascqv4J-yEl84sLDO7RDGWYRLDx0jWR44JagowZGWtHiG4ANR6JP6h4i-a1XBUr6uyIa8dkgEV-ywgFwSrWGH3S_X_c51RHQX9hNykMSKJt2-V_sqoG6iaq5Tu4rdM-xhBi0sQRCKhSkVqaqFvvKYzT0R_zDUvKDlf8Ph0lbVEqCjvC0GK2rLNp26gMx3w"/>
+</a>
+<div class="md:-ml-24 z-20 bg-surface-container-lowest p-12 rounded-xl max-w-xl shadow-xl">
+<span class="text-secondary font-bold tracking-widest text-sm uppercase mb-4 block">Destination Active</span>
+<h2 class="text-5xl font-bold text-primary mb-6">Marrakech</h2>
+<p class="text-on-surface-variant mb-8 leading-relaxed">The beating heart of the Kingdom. Discover century-old Riads transformed into modern masterpieces of heritage and luxury.</p>
+<a class="inline-flex items-center gap-2 font-bold text-primary hover:text-secondary transition-colors group" href="/cities/marrakech">
+                            Explore Listings
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-2" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Agadir Hero Card (Reverse Asymmetric) -->
+<div class="relative flex flex-col md:flex-row-reverse items-center gap-12 md:gap-0">
+<a class="w-full md:w-2/3 aspect-[16/9] rounded-xl overflow-hidden group shadow-lg z-10" href="/cities/agadir">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Agadir coastline with golden sandy beach and white modern architecture buildings overlooking the Atlantic Ocean" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVemcM1RMNKdnFzDkbnKjrhFuHZDJ2Q1-Md-uvvIfvnd8p03HTSwMnenYU9ad61VuqcicG4cLuzj8nZHNSGN_-mfIG6bhmhiksCCrUUbBtStkvHLT-mfPYEc_4t1gIv4AvZMdZANI6nPOgMnjjor1RTZeTFR-ARLA_VMQyHJ6a1C1uy1sOFH33DUKDeaUNtZs3KC0PIQyKGtiadvMtnxE0zG2IY6UC6VCyL_Lb3o9N4JyOl22b3a3f6Yow7Zc7XhK4NnXxVZc_9G0"/>
+</a>
+<div class="md:-mr-24 z-20 bg-surface-container-lowest p-12 rounded-xl max-w-xl shadow-xl">
+<span class="text-secondary font-bold tracking-widest text-sm uppercase mb-4 block">Destination Active</span>
+<h2 class="text-5xl font-bold text-primary mb-6">Agadir</h2>
+<p class="text-on-surface-variant mb-8 leading-relaxed">Where the Atlantic meets architectural refinement. Modernist villas and coastal estates for those who seek the sun.</p>
+<a class="inline-flex items-center gap-2 font-bold text-primary hover:text-secondary transition-colors group" href="/cities/agadir">
+                            Explore Listings
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-2" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Cities Section -->
+<section class="px-12 py-32">
+<div class="mb-16">
+<h3 class="text-4xl font-bold text-primary mb-4">Upcoming Cities</h3>
+<p class="text-on-surface-variant text-lg">Expansion in progress. Curating the finest properties in Morocco's rising capitals.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Casablanca -->
+<div class="group cursor-default">
+<div class="aspect-[3/4] rounded-xl overflow-hidden relative mb-6 grayscale hover:grayscale-0 transition-all duration-700">
+<div class="absolute inset-0 bg-primary/40 group-hover:bg-transparent transition-colors duration-700 z-10"></div>
+<div class="absolute top-6 left-6 z-20 bg-white/20 backdrop-blur-md px-4 py-1 rounded-full border border-white/20">
+<span class="text-xs font-bold text-white tracking-widest">COMING SOON</span>
+</div>
+<img class="w-full h-full object-cover" data-alt="Art deco inspired architecture in downtown Casablanca with palm trees and a clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlNCz5qPakrR3YC_Qb394rsIov-xoT6u4tLKVOkDopR165L8PWyVC-o4oygr4yPMwXa9rpO9WJlCE-v5edCQy4ERl2ik0V86S1aG_aSHxB7PVeO5qfpAp87vH8Epk1PFDlAymYeC9vj5JtNU711jUI18YJLTNKlEXJn0sgtD2aRH6htfI282-f945CE4NGe_7qRsRs3OeuOtOWSU37jdt7xQB4gejehzThi3tiGXucwAH8OoTQWW-jmsIehFhi1MzLYKslee-4-5I"/>
+</div>
+<h4 class="text-2xl font-bold text-primary">Casablanca</h4>
+<p class="text-on-surface-variant mt-2">The Cosmopolitan Pulse</p>
+</div>
+<!-- Tanger -->
+<div class="group cursor-default">
+<div class="aspect-[3/4] rounded-xl overflow-hidden relative mb-6 grayscale hover:grayscale-0 transition-all duration-700">
+<div class="absolute inset-0 bg-primary/40 group-hover:bg-transparent transition-colors duration-700 z-10"></div>
+<div class="absolute top-6 left-6 z-20 bg-white/20 backdrop-blur-md px-4 py-1 rounded-full border border-white/20">
+<span class="text-xs font-bold text-white tracking-widest">EXPANSION</span>
+</div>
+<img class="w-full h-full object-cover" data-alt="Tangier medina overlooking the Strait of Gibraltar with blue and white buildings under soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOBxSibhIB5Ir7_50gPhnKn50mObkgEpY13GPJTsDZFvSwsWvDpwsR3Gl6b-ghc4WDi4AX0_9OBmew4ImabJzZW83voolI-FR0Ob8Td616ofrwD_jr0Y1Xi6jf2CYMwqF0VjwnxDjHAt3aL9u1n-Lo-y8uLv3AsgG_uBeQE19MLFhH7byywYVyqF2r6p68mDNrSSXjAIRQcqBzZoboxfzAvH77RjfBp_rIrPywAbGRw09M8TK5FzVwYoIfDGUlblvKvwLcv4HCnlk"/>
+</div>
+<h4 class="text-2xl font-bold text-primary">Tanger</h4>
+<p class="text-on-surface-variant mt-2">The Gateway to Europe</p>
+</div>
+<!-- Rabat -->
+<div class="group cursor-default">
+<div class="aspect-[3/4] rounded-xl overflow-hidden relative mb-6 grayscale hover:grayscale-0 transition-all duration-700">
+<div class="absolute inset-0 bg-primary/40 group-hover:bg-transparent transition-colors duration-700 z-10"></div>
+<div class="absolute top-6 left-6 z-20 bg-white/20 backdrop-blur-md px-4 py-1 rounded-full border border-white/20">
+<span class="text-xs font-bold text-white tracking-widest">COMING SOON</span>
+</div>
+<img class="w-full h-full object-cover" data-alt="Rabat ancient city walls and Hassan Tower landmark during the blue hour with glowing city lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_z188MFckZeDdHpL8BVJy7DxBNRBKbticKdbsrJiEssJtmO312d4lNa0WWckj4i7uGEPcuqgAk-Vf548mk9dCqrsC-KdaFrKrOLRXPbuJOU--udKpxuS7evYWw6H42Hr9Y2NDYy-PVuq13Oivq9L_is76p0SlAV_J76XPoya9unAh2_J3KxipzkYBCPRfhfUXgTr77dIgovDCkCpQQI6TPqn5wXiUmEqmDX-bq6F4-yPCOjcsR2O18CAY8RnBcG1vSv01Z3LCxHQ"/>
+</div>
+<h4 class="text-2xl font-bold text-primary">Rabat</h4>
+<p class="text-on-surface-variant mt-2">The Imperial Majesty</p>
+</div>
+</div>
+</section>
+<!-- Newsletter / Contact CTA -->
+<section class="px-12 py-32 bg-primary">
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="text-5xl font-bold text-on-primary mb-8">Can't find your city?</h2>
+<p class="text-emerald-100/70 text-xl mb-12">We are constantly expanding our portfolio. Register your interest for priority access to upcoming market listings.</p>
+<div class="flex flex-col md:flex-row gap-4 justify-center">
+<input class="px-8 py-4 rounded-full bg-emerald-900/50 border-none text-white placeholder-emerald-100/50 focus:ring-2 focus:ring-secondary min-w-[320px]" placeholder="Enter your email address" type="email"/>
+<button class="px-10 py-4 bg-secondary text-white rounded-full font-bold hover:bg-secondary/90 transition-all">Get Updates</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-12 grid grid-cols-1 md:grid-cols-4 gap-8 bg-emerald-900 dark:bg-black">
+<div class="flex flex-col gap-6">
+<div class="text-2xl font-black text-white">Dar &amp; Co</div>
+<p class="text-emerald-100/80 font-body">Curating architectural heritage and luxury living across the Moroccan Kingdom.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-amber-400 font-headline font-bold text-lg">Links</h5>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors font-body" href="#">About Us</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors font-body" href="#">Terms of Service</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors font-body" href="#">Privacy Policy</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors font-body" href="#">Contact Support</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-amber-400 font-headline font-bold text-lg">Portfolio</h5>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors font-body" href="#">Featured Riads</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors font-body" href="#">Coastal Villas</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors font-body" href="#">Historic Estates</a>
+</div>
+<div class="flex flex-col gap-6">
+<h5 class="text-amber-400 font-headline font-bold text-lg">Legal</h5>
+<p class="text-emerald-100/80 font-body leading-relaxed">© 2024 Dar &amp; Co. Architectural Heritage Curated. All rights reserved.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-white cursor-pointer hover:text-amber-400" data-icon="public">public</span>
+<span class="material-symbols-outlined text-white cursor-pointer hover:text-amber-400" data-icon="share">share</span>
+</div>
+</div>
+</footer>
+</body></html>

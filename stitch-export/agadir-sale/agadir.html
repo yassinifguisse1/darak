@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dar &amp; Co | Agadir Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f3f3f6",
+                    "surface-bright": "#f9f9fc",
+                    "on-error": "#ffffff",
+                    "surface-container": "#eeeef0",
+                    "primary-fixed-dim": "#95d1ce",
+                    "secondary-fixed-dim": "#e9c176",
+                    "background": "#f9f9fc",
+                    "primary-fixed": "#b1eeea",
+                    "primary": "#003331",
+                    "on-background": "#1a1c1e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#7ebab7",
+                    "primary-container": "#004b49",
+                    "on-surface-variant": "#3f4948",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#261900",
+                    "on-tertiary-fixed-variant": "#4f4537",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#785a1a",
+                    "on-primary-fixed-variant": "#084f4d",
+                    "secondary-fixed": "#ffdea5",
+                    "secondary-container": "#fed488",
+                    "surface-tint": "#2a6865",
+                    "surface-dim": "#dadadc",
+                    "inverse-primary": "#95d1ce",
+                    "surface-variant": "#e2e2e5",
+                    "surface": "#f9f9fc",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#00201f",
+                    "inverse-surface": "#2f3133",
+                    "tertiary-fixed": "#f0e0cc",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#221a0e",
+                    "inverse-on-surface": "#f0f0f3",
+                    "surface-container-high": "#e8e8ea",
+                    "outline": "#707978",
+                    "tertiary-fixed-dim": "#d3c4b1",
+                    "on-surface": "#1a1c1e",
+                    "tertiary-container": "#4b4133",
+                    "secondary": "#775a19",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#342b1e",
+                    "surface-container-highest": "#e2e2e5",
+                    "outline-variant": "#bfc8c7",
+                    "on-tertiary-container": "#bbad9b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed-dim">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-12 h-20 bg-white/60 dark:bg-emerald-950/60 backdrop-blur-md">
+<div class="text-2xl font-bold tracking-tight text-emerald-900 dark:text-emerald-50">Dar &amp; Co</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300" href="#">For Sale</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300" href="#">For Rent</a>
+<a class="text-emerald-900 dark:text-emerald-100 font-bold border-b-2 border-emerald-900" href="#">Cities</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300" href="#">Types</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300" href="#">Why Choose Us</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hidden lg:block bg-primary text-on-primary px-6 py-2.5 rounded-full font-semibold transition-transform active:scale-95 duration-200">Submit Your Property</button>
+<div class="flex gap-3 text-emerald-900">
+<span class="material-symbols-outlined cursor-pointer hover:text-emerald-600" data-icon="language">language</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-emerald-600" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-[921px] w-full flex items-center px-6 md:px-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Agadir Coastal Luxury" class="w-full h-full object-cover" data-alt="Stunning luxury beachfront villa in Agadir at dusk with palm trees, infinity pool, and golden sunset reflection on the Atlantic ocean" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYq_Ktre5jFsWlF5paSIl-5aSgyJ5_sIfmggN22p1i0z1OqKe-F9f-I6KS11FR89d8db67rXV6yQM6EcYo20DZ08SSGP7j7yyZBws-4IWJxkt46K_DmgzjWUXS8oQMAde1eweh0Nq_jv-sDGu4CRGedV2YRCgWso4tYAvlMeK8fvvzCp3F1jzUStnQTbZfl8Uq_OdEOSEI6v2S2d7eriiCnCYI14rQmOSMn-b9dxRdKeo0TkBsV_UjlkNPUK3eIWOfS6wqWC71KRU"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-4xl">
+<span class="text-secondary-fixed bg-primary/40 backdrop-blur-md px-4 py-1 rounded-full text-sm font-bold tracking-widest uppercase mb-6 inline-block">Destination Agadir</span>
+<h1 class="text-6xl md:text-8xl font-extrabold text-white leading-tight mb-6 -tracking-tighter">
+                The Atlantic <br/> <span class="text-secondary-fixed">Sanctuary</span>
+</h1>
+<p class="text-xl text-white/90 max-w-xl leading-relaxed mb-8">
+                Where the Atlas Mountains embrace the Atlantic breeze. Discover a city defined by year-round sun, modernist architecture, and vibrant coastal living.
+            </p>
+<div class="flex gap-4">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-full font-bold text-lg hover:bg-on-secondary-container transition-all">Explore Listings</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all">Watch City Film</button>
+</div>
+</div>
+</header>
+<main class="relative bg-background">
+<!-- Why Invest in Agadir - Asymmetric Editorial Layout -->
+<section class="py-32 px-6 md:px-24 container mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5 space-y-8">
+<h2 class="text-4xl md:text-5xl font-black text-primary leading-none">The Jewel of <br/>The Souss-Massa</h2>
+<div class="h-1 w-24 bg-secondary"></div>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                        Agadir offers a unique investment proposition: 300 days of sunshine annually, a booming tourism sector, and modern infrastructure. From the chic promenade of the Marina to the bohemian luxury of Taghazout, the region is undergoing a significant architectural Renaissance.
+                    </p>
+<div class="grid grid-cols-2 gap-8 pt-4">
+<div>
+<span class="block text-3xl font-black text-primary">300+</span>
+<span class="text-sm text-outline font-bold uppercase tracking-wider">Sunny Days</span>
+</div>
+<div>
+<span class="block text-3xl font-black text-primary">12%</span>
+<span class="text-sm text-outline font-bold uppercase tracking-wider">Avg. ROI</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 relative">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden relative z-10 transform translate-x-4">
+<img alt="Agadir Architecture" class="w-full h-full object-cover" data-alt="Interior of a modern Moroccan riad in Agadir with minimalist white walls, arched doorways, and a turquoise plunge pool" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmpm3liCT9dwn733T3o8yaL_p6fl40P5QDOVf13hr9bZPiYppUcLXv4AgUoqWT1u9oTXts1h-53gwWpW5WJ4me0YNygPfj1i6djvNj-4DN5TNvP64O8CicRCzOuEQIV_w1oczFymC4B5pC9llBTECuNwiTpXSqQaeVhslw8fErsHW-7lROy9KkiLB_ug_atX8dCvt4ovIx7TUcAMkP3o-xT2UHdtxwy9p8GY9WgaQ7lsXRngQptWiLLvxb4SBZ_Z2Z5TGylA8TqzY"/>
+</div>
+<div class="absolute -bottom-10 -left-10 w-2/3 aspect-square bg-primary-container rounded-xl overflow-hidden -z-0">
+<img alt="Agadir Coastline" class="w-full h-full object-cover opacity-80" data-alt="Wide shot of Agadir beach coastline with the 'God, King, Country' inscription on the hill during golden hour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8hCDqMvcD6EyFO2xidh3X6H4u7fmftXqS6BbCVQjzHGYdQ1wbSM_gZ86gi2TIq-LG3xlD6Gw9eQ53CWy3PHxusdjViMp8jQTPsNPknIfeY87jR3Vn9_b9Yq7UoyOoQpMBdayx4FQzVnU1HDMlNoVW_g7tco1bKgQLEaLbVUHSq_U4NRBZS6FJ9-DEQZQMzUDM28C6Q5DKcOlJpzb0D2Jn-CFUiTpfBDW_y7Ao0rMC8TikvyMrD9Q8Rpp_TkTYXv-GvKHzhJE5vY4"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Neighborhood Highlights - Bento Grid -->
+<section class="py-24 bg-surface-container-low">
+<div class="container mx-auto px-6 md:px-24">
+<div class="mb-16 flex justify-between items-end">
+<div>
+<h2 class="text-3xl font-black text-primary">Neighborhood Highlights</h2>
+<p class="text-on-surface-variant mt-2 font-medium">Curated districts for every lifestyle.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 group">
+                        View Interactive Map 
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Marina -->
+<div class="group relative overflow-hidden rounded-xl bg-white p-2">
+<div class="aspect-[4/3] overflow-hidden rounded-lg">
+<img alt="The Marina" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Luxury yachts moored at Agadir Marina with upscale white apartment buildings and cafes lining the waterfront" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALFWgsF3i3oDUvhOA1b9KmJTBrtQ1SGdMZXH0YwQerDgpLcTGo1sIG1uZJl74jgmCNAvQv5TgUlY-b5RUOhLKwxTnMGtODpfSCh8TNsqRadDzFoM8YUBXoCEaYBE0PJ94Qed2DGH_MN1iYeWgdHzIrJM5N-fhnRAK_Q7lt_9tjMtRSd3DQzAsh9FBsTX_XDf_aD1V58m0cA5i47xAnry7RYsgExModSk9yJjjgvxuIQ0yAow0oxKl-9Khqzam2tkzrejuYbyAfsuo"/>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-primary mb-2">The Marina</h3>
+<p class="text-on-surface-variant text-sm">Sophisticated waterfront living, upscale dining, and boutique shopping right at the Atlantic's edge.</p>
+</div>
+</div>
+<!-- Agadir Oufella -->
+<div class="group relative overflow-hidden rounded-xl bg-white p-2">
+<div class="aspect-[4/3] overflow-hidden rounded-lg">
+<img alt="Agadir Oufella" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="The ancient fortress of Agadir Oufella at night with warm lights glowing against the mountain silhouette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNo6sg5prOUbBWflbY8UgHkRx9ynsvHxBOONQhhpoGh6E-F4CAKb7OQkedVKuVuNjYRLs72Cem993WGqpkQtMkXTARtsBP3qPDlrOlvRAfLb4ak28T0fmGel6MsTUXsgsxq9V0LgJfKnRMFwGqBTWal3Nfz1t6DQ4UWY2SW8HpN1vTuVCg1yAxyL_n7XcODI3DpM0iLGdoOSA-6681_VNz2x-XozHJeK1hDLpTX30G56BG-dq8MFLmKV7gy59_S0b79Ewq6Od604A"/>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-primary mb-2">Agadir Oufella</h3>
+<p class="text-on-surface-variant text-sm">Heritage and panoramic views. A blend of historical significance and prestigious hilltop properties.</p>
+</div>
+</div>
+<!-- Taghazout -->
+<div class="group relative overflow-hidden rounded-xl bg-white p-2">
+<div class="aspect-[4/3] overflow-hidden rounded-lg">
+<img alt="Taghazout Bay" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Surfer catching a wave in Taghazout with the colorful Moroccan village buildings on the cliffside background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGvy5vbb6HWF053Dj7csgYFtzuiUR4bpZtphnIhqlZKOMDLyhhDu0gWrFPdNaUV2njnjsuNLn9s4UJ9xKUNapDF2S4mo73fChlUUYDlwezPBg8In0ZsmBWkpzm7nccybn0u58PdLgrBe9shJnmUQQDLku_hby-waXmxHnMMPpg38S6IjgmPMO6-XeB8Pg4f-A59M5F8hnE9HI3usEIxYhEQDmXzQcUxi0ef9sTerPV3cpthO6IOYfTzr6gD6e60aYhuBQjgjn3Ewk"/>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-primary mb-2">Taghazout Bay</h3>
+<p class="text-on-surface-variant text-sm">The epicenter of bohemian luxury. World-class surfing meets high-end eco-resorts and private villas.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Listings Section -->
+<section class="py-32 container mx-auto px-6 md:px-24">
+<div class="flex flex-col md:flex-row justify-between items-center mb-16 gap-8">
+<h2 class="text-4xl font-black text-primary">Browse Agadir Listings</h2>
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 rounded-full border border-outline-variant text-primary font-bold hover:bg-primary hover:text-white transition-all">All Properties</button>
+<button class="px-6 py-2 rounded-full bg-primary text-white font-bold">Villas</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-primary font-bold hover:bg-primary hover:text-white transition-all">Apartments</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-primary font-bold hover:bg-primary hover:text-white transition-all">Plots</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Card 1 -->
+<div class="group flex flex-col">
+<div class="aspect-[1/1] rounded-xl overflow-hidden relative">
+<img alt="Luxury Villa" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Ultra modern white villa in Taghazout with floor-to-ceiling glass walls, infinity pool, and ocean views" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrHOAMdi_Kja8swi2ysc1vUEFmZXfO_AcwSmYUf8uwB3JWRFTEg5BLPgjT4sGnrobyE3-k3nqnt7HNkAlpCSLO98MlgNDg05K9JE6T-6RVNVA5Ij2_XUjWf2wfNLAtDylVE-yTdLL1bXisyHn6E2v4U0mEEKAfwZWK3A9Ay3IrfoFjx4pqYlYv3mYq4EBYpwevSm3UU6yztKFexxJ8nWmhs11qV4l5nGSJpcUt-BMANLOm5ephSBy8esGQsX8J8RRYfKfEHU3NQ7Q"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-black text-primary">PREMIUM</div>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<p class="text-sm font-bold text-secondary uppercase tracking-widest">Taghazout Bay</p>
+<h3 class="text-2xl font-bold text-primary mt-1">Villa L'Atlantique</h3>
+</div>
+<p class="text-2xl font-black text-primary">€1.2M</p>
+</div>
+<div class="flex gap-4 mt-4 text-on-surface-variant font-medium">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="bed">bed</span> 4</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="bathtub">bathtub</span> 5</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="square_foot">square_foot</span> 450m²</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col">
+<div class="aspect-[1/1] rounded-xl overflow-hidden relative">
+<img alt="Marina Penthouse" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Luxury penthouse apartment terrace in Agadir Marina with white outdoor furniture and view of sailboats" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHyqWn8_UVygOLb_v26DvuFCiN41QjNDX0op_26HQnGY3HKYhsCLWrs_hp55AslHXP13qqWsFw6fjvw8AyFpbjNYkeMrD0hBeh6YHc735y0iDEQG380LCY6Cm2psY_dnr1Z4ffvIszbed1LQO_SlmcCFotwkXX5LeGShT-kGS7XWlfoDHdqpy4fEUbX9RKotb5nIG5reHORz7sSPscEbEbDeKsPfNuxdkNTIfXgPZDZ4r2x-o8n6a4NjUPbPmbYgmUp_R0WV1H3zU"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-black text-primary">FOR SALE</div>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<p class="text-sm font-bold text-secondary uppercase tracking-widest">Marina Agadir</p>
+<h3 class="text-2xl font-bold text-primary mt-1">Azure Sky Penthouse</h3>
+</div>
+<p class="text-2xl font-black text-primary">€780K</p>
+</div>
+<div class="flex gap-4 mt-4 text-on-surface-variant font-medium">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="bed">bed</span> 2</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="bathtub">bathtub</span> 2</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="square_foot">square_foot</span> 180m²</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col">
+<div class="aspect-[1/1] rounded-xl overflow-hidden relative">
+<img alt="Modern Riad" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Modern architectural riad with white clean lines and lush greenery in a quiet residential area of Agadir" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwUd5InXpExubXea8mqP66OfNd01qLQBlv_FeeOyF_fwDkpeJDP7XzEIpSYT0L-wezuTOALr6exoQcBZj96bayS6xMwf52CI3BMnUr1UKv6vLNPlDDVhKcrbNc-gksEgsLCtZfiGC071hHG6Bq28zGtEYNfBBtFPce0x063CwpQGe_4n0sS48EtKnOdoOb76CTHXu_40E3Mq-vz7rMs3xw8MsAhWX0FkvyuNBswaEGZi5m2tpyJtz27UQOC0llwkyrTFqOXMA5KL0"/>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<p class="text-sm font-bold text-secondary uppercase tracking-widest">Founty District</p>
+<h3 class="text-2xl font-bold text-primary mt-1">Souss Heritage Riad</h3>
+</div>
+<p class="text-2xl font-black text-primary">€950K</p>
+</div>
+<div class="flex gap-4 mt-4 text-on-surface-variant font-medium">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="bed">bed</span> 5</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="bathtub">bathtub</span> 4</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="square_foot">square_foot</span> 320m²</span>
+</div>
+</div>
+</div>
+<div class="mt-20 text-center">
+<button class="bg-primary text-on-primary px-12 py-5 rounded-full font-bold hover:shadow-2xl transition-all inline-flex items-center gap-3 group">
+                    Explore All 124 Listings
+                    <span class="material-symbols-outlined group-hover:rotate-45 transition-transform" data-icon="north_east">north_east</span>
+</button>
+</div>
+</section>
+<!-- Sticky Contact Button -->
+<div class="fixed bottom-10 right-10 z-[60]">
+<button class="flex items-center gap-3 bg-primary text-on-primary pl-4 pr-6 py-3 rounded-full shadow-2xl hover:-translate-y-1 transition-all border border-primary-container">
+<div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="support_agent">support_agent</span>
+</div>
+<span class="font-bold">Contact Agent</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-12 grid grid-cols-1 md:grid-cols-4 gap-8 bg-emerald-900 dark:bg-black text-emerald-50 dark:text-emerald-100">
+<div class="space-y-4">
+<div class="text-2xl font-black text-white">Dar &amp; Co</div>
+<p class="text-emerald-100/80 max-w-xs text-sm leading-relaxed">
+                © 2024 Dar &amp; Co. Architectural Heritage Curated. Curating the finest properties across the Maghreb.
+            </p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-black text-white">Explore</h4>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors" href="#">Our Portfolio</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors" href="#">Agadir Marina</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors" href="#">Taghazout Eco-Living</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors" href="#">Investment Guide</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-black text-white">Company</h4>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors" href="#">About Us</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors" href="#">Terms of Service</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors" href="#">Privacy Policy</a>
+<a class="text-emerald-100/80 hover:text-amber-200 transition-colors" href="#">Contact Support</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-black text-white">Newsletter</h4>
+<p class="text-emerald-100/80 text-sm">Join our elite circle for private viewings.</p>
+<div class="flex">
+<input class="bg-emerald-800/50 border-none rounded-l-full px-4 text-sm focus:ring-0 w-full placeholder:text-emerald-100/40" placeholder="Email address" type="email"/>
+<button class="bg-amber-400 text-emerald-900 px-4 py-2 rounded-r-full font-bold">Join</button>
+</div>
+</div>
+</footer>
+</body></html>

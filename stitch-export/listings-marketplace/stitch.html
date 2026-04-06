@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dar &amp; Co | Galerie de Propriétés de Prestige</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Plus+Jakarta+Sans:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#fed488",
+                        "on-tertiary-container": "#bbad9b",
+                        "surface": "#f9f9fc",
+                        "surface-variant": "#e2e2e5",
+                        "on-secondary-fixed": "#261900",
+                        "tertiary-container": "#4b4133",
+                        "on-surface-variant": "#3f4948",
+                        "surface-container-low": "#f3f3f6",
+                        "outline": "#707978",
+                        "secondary": "#775a19",
+                        "on-secondary-container": "#785a1a",
+                        "on-primary-fixed-variant": "#084f4d",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#95d1ce",
+                        "on-background": "#1a1c1e",
+                        "background": "#f9f9fc",
+                        "surface-dim": "#dadadc",
+                        "surface-bright": "#f9f9fc",
+                        "error": "#ba1a1a",
+                        "primary-container": "#004b49",
+                        "on-surface": "#1a1c1e",
+                        "on-primary-container": "#7ebab7",
+                        "secondary-fixed-dim": "#e9c176",
+                        "primary-fixed-dim": "#95d1ce",
+                        "secondary-fixed": "#ffdea5",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#2a6865",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#4f4537",
+                        "surface-container-high": "#e8e8ea",
+                        "primary": "#003331",
+                        "tertiary-fixed-dim": "#d3c4b1",
+                        "tertiary": "#342b1e",
+                        "primary-fixed": "#b1eeea",
+                        "on-tertiary-fixed": "#221a0e",
+                        "outline-variant": "#bfc8c7",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#2f3133",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "surface-container-highest": "#e2e2e5",
+                        "surface-container": "#eeeef0",
+                        "tertiary-fixed": "#f0e0cc",
+                        "inverse-on-surface": "#f0f0f3",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#00201f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f9f9fc; }
+        .font-headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-6 md:px-12 h-20 bg-white/60 dark:bg-emerald-950/60 backdrop-blur-md">
+<div class="text-2xl font-bold tracking-tight text-emerald-900 dark:text-emerald-50 font-headline">Dar &amp; Co</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-emerald-900 dark:text-emerald-100 font-bold border-b-2 border-emerald-900 py-1" href="#">For Sale</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300" href="#">For Rent</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300" href="#">Cities</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300" href="#">Types</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/70 hover:text-emerald-600 transition-colors duration-300" href="#">Why Choose Us</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden lg:block bg-primary text-on-primary px-6 py-2.5 rounded-full font-semibold transition-transform active:scale-95 duration-200 ease-in-out">Submit Your Property</button>
+<div class="flex gap-2 text-emerald-900">
+<span class="material-symbols-outlined cursor-pointer p-2 hover:bg-surface-container-low rounded-full">language</span>
+<span class="material-symbols-outlined cursor-pointer p-2 hover:bg-surface-container-low rounded-full">account_circle</span>
+</div>
+</div>
+</nav>
+<main class="pt-28 pb-20 px-6 md:px-12 max-w-screen-2xl mx-auto">
+<!-- Search & Editorial Header -->
+<header class="mb-12">
+<h1 class="text-5xl md:text-6xl font-headline font-extrabold tracking-tight text-primary mb-4">Découvrez l'Exception</h1>
+<p class="text-lg text-on-surface-variant max-w-2xl">Une collection exclusive de riads historiques, villas contemporaines et appartements de prestige à travers le Maroc.</p>
+</header>
+<div class="flex flex-col lg:flex-row gap-12">
+<!-- Filter Sidebar -->
+<aside class="lg:w-80 flex-shrink-0">
+<div class="bg-surface-container-low p-8 rounded-xl sticky top-28">
+<h3 class="font-headline text-xl font-bold mb-6 text-primary">Filtres Avancés</h3>
+<form class="space-y-6">
+<!-- Transaction Type -->
+<div class="flex p-1 bg-surface-container-highest rounded-full">
+<button class="flex-1 py-2 rounded-full bg-primary text-on-primary font-bold shadow-sm" type="button">Vente</button>
+<button class="flex-1 py-2 rounded-full text-on-surface-variant font-medium" type="button">Location</button>
+</div>
+<!-- Location & Type -->
+<div class="space-y-4">
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-secondary mb-2">Ville</label>
+<select class="w-full bg-surface-container-lowest border-none rounded-lg focus:ring-2 focus:ring-primary h-12 px-4">
+<option>Marrakech</option>
+<option>Casablanca</option>
+<option>Tanger</option>
+<option>Rabat</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-secondary mb-2">Type de Bien</label>
+<select class="w-full bg-surface-container-lowest border-none rounded-lg focus:ring-2 focus:ring-primary h-12 px-4">
+<option>Riad</option>
+<option>Villa Moderne</option>
+<option>Appartement de luxe</option>
+<option>Terrain</option>
+</select>
+</div>
+</div>
+<!-- Price Range -->
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-secondary mb-2">Budget (MAD)</label>
+<div class="flex gap-2 items-center">
+<input class="w-full bg-surface-container-lowest border-none rounded-lg h-10 px-3 text-sm" placeholder="Min" type="text"/>
+<span class="text-outline">-</span>
+<input class="w-full bg-surface-container-lowest border-none rounded-lg h-10 px-3 text-sm" placeholder="Max" type="text"/>
+</div>
+</div>
+<!-- Features Chips -->
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-secondary mb-4">Commodités</label>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-1.5 rounded-full bg-primary text-on-primary text-sm font-medium cursor-pointer">Piscine</span>
+<span class="px-4 py-1.5 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed text-sm font-medium cursor-pointer hover:bg-outline-variant transition-colors">Jardin</span>
+<span class="px-4 py-1.5 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed text-sm font-medium cursor-pointer hover:bg-outline-variant transition-colors">Spa</span>
+<span class="px-4 py-1.5 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed text-sm font-medium cursor-pointer hover:bg-outline-variant transition-colors">Garage</span>
+</div>
+</div>
+<!-- Area & Bed/Bath -->
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-secondary mb-2">Chambres</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-lg h-10 px-3 text-sm" placeholder="2+" type="number"/>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-secondary mb-2">SDB</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-lg h-10 px-3 text-sm" placeholder="1+" type="number"/>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-bold hover:bg-primary-container transition-colors shadow-lg shadow-primary/10" type="submit">Appliquer les filtres</button>
+</form>
+</div>
+</aside>
+<!-- Main Content Area -->
+<section class="flex-1">
+<!-- Sorting & Stats -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
+<p class="text-on-surface-variant font-medium">Affichage de <span class="text-primary font-bold">124 propriétés</span> trouvées</p>
+<div class="flex items-center gap-3">
+<span class="text-sm font-bold text-secondary">Trier par:</span>
+<select class="bg-transparent border-none focus:ring-0 font-bold text-primary cursor-pointer p-0">
+<option>Nouveautés</option>
+<option>Prix (Croissant)</option>
+<option>Prix (Décroissant)</option>
+<option>Surface (m²)</option>
+</select>
+</div>
+</div>
+<!-- Property Grid (Asymmetrical Intent) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<!-- Property Card 1 -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-8px]">
+<div class="relative h-[340px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Luxurious traditional Moroccan Riad with intricate tilework and a central courtyard pool under soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxbLY462KjP7pwHrQvZ8Pgz-RZqccwICgU8QhPJGxPaqgk_c9uwr1o6cQrQDmL2-zyOXW7gvU756Y36EL8cLgM5bkYy8qhDDWkT_Lpg6PQa4ycxJ4PnuBab0GHu5ZmdujZ8gyVMyLVv5zIfX8dSXDe5oH_QknysPUqfoyA778qpGjRZl8T4vvdcr8EOkSjFGH_cSFN9zfBS9n8JAkzHD9D7Goe-m_cFi8gkBBgomu5ciCW3s4YB7fNJOjsg8zmQadLqlUqs0DwIZA"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-secondary text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">Vérifié</span>
+<span class="bg-primary/80 backdrop-blur-md text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">Premium</span>
+</div>
+<button class="absolute bottom-4 right-4 bg-white/20 backdrop-blur-xl p-3 rounded-full text-white hover:bg-white hover:text-primary transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h2 class="text-2xl font-headline font-bold text-primary leading-tight">Palais de l'Atlas Heritage</h2>
+<p class="text-xl font-headline font-extrabold text-secondary">8.450.000 MAD</p>
+</div>
+<p class="flex items-center gap-2 text-on-surface-variant text-sm mb-6">
+<span class="material-symbols-outlined text-sm">location_on</span> Marrakech, Medina
+                            </p>
+<div class="flex justify-between items-center pt-6 border-t border-surface-container-high">
+<div class="flex gap-6 text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">bed</span>
+<span class="text-sm font-bold">6</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">bathtub</span>
+<span class="text-sm font-bold">5</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">square_foot</span>
+<span class="text-sm font-bold">420 m²</span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Property Card 2 -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-8px]">
+<div class="relative h-[340px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Modern minimalist villa in Casablanca with floor to ceiling windows overlooking a manicured lawn and glass pool" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADCAwP_oPW2yZiDPPQ7jQmIMf_NqIklQylHnsS7zoWq7Iuxg-qGlilm9-TwcYKnM3xwO-SBLEvSSn_zUTXlCDAVxSCqqAxgBTOTgBjFrGmIyJKeQhq6i6qbvCIwCghlNFzr_Ez39U59biDdZS1_cSX3EIqi29dJQbDfo9dWJWFL83AWhPtso4c66QyS8upx62lUG-h-JreP5QpkIchiPc3-Dt_a9u_RTc9-DjYttwF1_F94dvXMc0Mi_iSf9z85y6_hRHr-rEwEWY"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-secondary text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">Vérifié</span>
+</div>
+<button class="absolute bottom-4 right-4 bg-white/20 backdrop-blur-xl p-3 rounded-full text-white hover:bg-white hover:text-primary transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h2 class="text-2xl font-headline font-bold text-primary leading-tight">Villa Horizon Contemporain</h2>
+<p class="text-xl font-headline font-extrabold text-secondary">12.200.000 MAD</p>
+</div>
+<p class="flex items-center gap-2 text-on-surface-variant text-sm mb-6">
+<span class="material-symbols-outlined text-sm">location_on</span> Casablanca, Anfa
+                            </p>
+<div class="flex justify-between items-center pt-6 border-t border-surface-container-high">
+<div class="flex gap-6 text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">bed</span>
+<span class="text-sm font-bold">4</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">bathtub</span>
+<span class="text-sm font-bold">4</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">square_foot</span>
+<span class="text-sm font-bold">650 m²</span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Property Card 3 -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-8px]">
+<div class="relative h-[340px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Elegant bright apartment interior with high ceilings, arched windows, and soft white curtains in Rabat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiJU44rofX9v4fm28RWCoxgw2Yo1XCc8JZ1meTJkWKTNvWaBzLO0fqeUnemvokH7xWybPsXoG8yrea15Z1zxRa3zOW_SyGDhNw399wub06KVKQHlzgpzct90cPFryps_FLpgJbimk3-XffDnrvoS1YsrzR8Rq9OCQlI56gno_5CjxGwK5oGIYST-NQhiRbNNybAba1e0dEbCmRlIqPbNvseVsSI8WkbExhikmD0ez_g6H1_eBfH4I0Hwl88P2X9O5jQcS4VaunRec"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-secondary text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">Vérifié</span>
+</div>
+<button class="absolute bottom-4 right-4 bg-white/20 backdrop-blur-xl p-3 rounded-full text-white hover:bg-white hover:text-primary transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h2 class="text-2xl font-headline font-bold text-primary leading-tight">Penthouse Les Jardins Suspendus</h2>
+<p class="text-xl font-headline font-extrabold text-secondary">4.150.000 MAD</p>
+</div>
+<p class="flex items-center gap-2 text-on-surface-variant text-sm mb-6">
+<span class="material-symbols-outlined text-sm">location_on</span> Rabat, Hay Riad
+                            </p>
+<div class="flex justify-between items-center pt-6 border-t border-surface-container-high">
+<div class="flex gap-6 text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">bed</span>
+<span class="text-sm font-bold">3</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">bathtub</span>
+<span class="text-sm font-bold">2</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">square_foot</span>
+<span class="text-sm font-bold">185 m²</span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Property Card 4 -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-8px]">
+<div class="relative h-[340px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Exotic coastal estate in Tangier with panoramic Mediterranean views, blue pool and white architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeipq9XNmPGvMzW3dMAHt6iK36OGjDgpIYSUDyClVmntW0arPeRAyFzZKVhUN0Nv7fJJ4DbBJvJk_BVOtQHNbGfeIokRzUpb0Mcm1ZuANq186OldIxlv9Agsq1D-bG2SQ0rxbtmtttpNeoKNEWeelHrbUXxqPYMUF4unaF5T4Wrbgtpz7GRqjbZPdBX9MR1cI0FCtKXoZ6l-KA8xdaFemXkp3eoMH7bAFh2nFw1iRmFlCKpq7HcFWuBCXO1ASOy4qtYmPJq_8EoKg"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-secondary text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">Vérifié</span>
+<span class="bg-primary/80 backdrop-blur-md text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">Vedette</span>
+</div>
+<button class="absolute bottom-4 right-4 bg-white/20 backdrop-blur-xl p-3 rounded-full text-white hover:bg-white hover:text-primary transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h2 class="text-2xl font-headline font-bold text-primary leading-tight">Domaine des Falaises Bleues</h2>
+<p class="text-xl font-headline font-extrabold text-secondary">15.800.000 MAD</p>
+</div>
+<p class="flex items-center gap-2 text-on-surface-variant text-sm mb-6">
+<span class="material-symbols-outlined text-sm">location_on</span> Tanger, Malabata
+                            </p>
+<div class="flex justify-between items-center pt-6 border-t border-surface-container-high">
+<div class="flex gap-6 text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">bed</span>
+<span class="text-sm font-bold">5</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">bathtub</span>
+<span class="text-sm font-bold">6</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">square_foot</span>
+<span class="text-sm font-bold">1200 m²</span>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<nav class="mt-16 flex justify-center items-center gap-4">
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container-high text-primary hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full bg-primary text-on-primary font-bold">1</button>
+<button class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-bold">2</button>
+<button class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-bold">3</button>
+<span class="w-12 h-12 flex items-center justify-center text-outline">...</span>
+<button class="w-12 h-12 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-bold">12</button>
+</div>
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container-high text-primary hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</nav>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-emerald-900 dark:bg-black w-full py-16 px-6 md:px-12 grid grid-cols-1 md:grid-cols-4 gap-12 text-emerald-50">
+<div class="md:col-span-1">
+<div class="text-2xl font-black text-white mb-6 font-headline">Dar &amp; Co</div>
+<p class="text-emerald-100/70 mb-6 leading-relaxed">Curateurs de l'héritage architectural marocain. Nous transformons chaque acquisition en une expérience culturelle unique.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-container">public</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-container">mark_email_unread</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-container">call</span>
+</div>
+</div>
+<div>
+<h4 class="font-headline font-bold text-white mb-6 uppercase tracking-widest text-sm">Services</h4>
+<ul class="space-y-4 text-emerald-100/80">
+<li><a class="hover:text-amber-200 transition-colors" href="#">Vente de Prestige</a></li>
+<li><a class="hover:text-amber-200 transition-colors" href="#">Gestion Locative</a></li>
+<li><a class="hover:text-amber-200 transition-colors" href="#">Conseil en Investissement</a></li>
+<li><a class="hover:text-amber-200 transition-colors" href="#">Estimation Gratuite</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold text-white mb-6 uppercase tracking-widest text-sm">Entreprise</h4>
+<ul class="space-y-4 text-emerald-100/80">
+<li><a class="hover:text-amber-200 transition-colors" href="#">À propos</a></li>
+<li><a class="hover:text-amber-200 transition-colors" href="#">Conditions d'utilisation</a></li>
+<li><a class="hover:text-amber-200 transition-colors" href="#">Politique de confidentialité</a></li>
+<li><a class="hover:text-amber-200 transition-colors" href="#">Support Client</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold text-white mb-6 uppercase tracking-widest text-sm">Newsletter</h4>
+<p class="text-sm text-emerald-100/70 mb-4">Recevez une sélection hebdomadaire de nos plus beaux biens.</p>
+<div class="flex">
+<input class="bg-emerald-800/50 border-none rounded-l-full px-4 w-full text-white placeholder-emerald-100/40 focus:ring-1 focus:ring-secondary-container" placeholder="Votre email" type="email"/>
+<button class="bg-secondary text-white px-6 py-2 rounded-r-full font-bold hover:bg-secondary-container hover:text-emerald-900 transition-colors">OK</button>
+</div>
+</div>
+<div class="md:col-span-4 pt-12 border-t border-emerald-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-emerald-100/40">
+<p>© 2024 Dar &amp; Co. Architectural Heritage Curated.</p>
+<p>Conçu pour l'élégance et la durabilité.</p>
+</div>
+</footer>
+</body></html>
