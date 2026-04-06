@@ -26,15 +26,20 @@ export function CityQuickSearch() {
           <h3 className="mt-2 font-headline text-2xl font-extrabold text-primary">
             Recherchez une ville
           </h3>
+          <p className="mt-2 max-w-xl text-sm text-on-surface-variant">
+            Accédez à nos pages par destination (quartiers, tendances et sélection premium).
+          </p>
         </div>
+
         <div className="relative w-full md:w-88">
+          <div className="absolute inset-0 rounded-full bg-white/35 shadow-[0_12px_40px_-26px_rgba(0,51,49,0.55)] ring-1 ring-black/5 backdrop-blur-xl" />
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder="Ex: Agadir, Marrakech…"
-            className="h-12 w-full rounded-full border border-black/10 bg-surface px-5 pr-11 text-sm font-medium text-on-surface outline-none placeholder:text-outline focus:border-primary/30 focus:ring-2 focus:ring-primary/25"
+            className="relative h-12 w-full rounded-full border border-black/8 bg-transparent px-5 pr-11 text-sm font-semibold text-on-surface outline-none placeholder:text-outline/70 focus:border-primary/30 focus:ring-2 focus:ring-primary/25"
           />
-          <span className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-outline">
+          <span className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-primary/70">
             <MaterialIcon name="search" />
           </span>
         </div>

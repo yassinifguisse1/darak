@@ -5,9 +5,13 @@ import { HomeFooter } from "./home-footer";
 import { HomeMobileChatFab } from "./home-mobile-chat-fab";
 import { HomeTopNav } from "./home-top-nav";
 
-export function SiteChrome({ children }: { children: ReactNode }) {
-  const year = new Date().getFullYear();
-
+export function SiteChrome({
+  children,
+  year,
+}: {
+  children: ReactNode;
+  year: number;
+}) {
   return (
     <div className="flex min-h-full flex-col">
       <HomeTopNav />

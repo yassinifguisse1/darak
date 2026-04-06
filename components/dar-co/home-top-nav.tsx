@@ -4,9 +4,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
+  CITY_LABELS,
+  CITY_SLUGS,
   ROUTES,
   isBiensNavActive,
   isNavActive,
+  villePath,
 } from "@/lib/routes";
 import { MaterialIcon } from "./material-icon";
 
@@ -18,15 +21,11 @@ const BIENS_CHILDREN = [
   { href: ROUTES.typesDeBiens, label: "Types de biens" },
 ] as const;
 
+const TOP_CITY_SLUGS = CITY_SLUGS.slice(0, 5);
+
 export function HomeTopNav() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
-  const [biensOpen, setBiensOpen] = useState(false);
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const [mobileBiensOpen, setMobileBiensOpen] = useState(false);
-  const biensRef = useRef<HTMLDivElement>(null);
-  /** White-on-glass chrome only on the home hero; inner pages use dark text on light backgrounds. */
-  const overHero = !scrolled && pathname === ROUTES.home;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > SCROLL_THRESHOLD_PX);
@@ -35,11 +34,24 @@ export function HomeTopNav() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => {
-    setMobileOpen(false);
-    setBiensOpen(false);
-    setMobileBiensOpen(false);
-  }, [pathname]);
+  return <HomeTopNavInner key={pathname} pathname={pathname} scrolled={scrolled} />;
+}
+
+function HomeTopNavInner({
+  pathname,
+  scrolled,
+}: {
+  pathname: string;
+  scrolled: boolean;
+}) {
+  const [biensOpen, setBiensOpen] = useState(false);
+  const [villesOpen, setVillesOpen] = useState(false);
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileBiensOpen, setMobileBiensOpen] = useState(false);
+  const biensRef = useRef<HTMLDivElement>(null);
+  const villesRef = useRef<HTMLDivElement>(null);
+  /** White-on-glass chrome only on the home hero; inner pages use dark text on light backgrounds. */
+  const overHero = !scrolled && pathname === ROUTES.home;
 
   useEffect(() => {
     if (!biensOpen) return;
@@ -51,6 +63,17 @@ export function HomeTopNav() {
     document.addEventListener("click", close);
     return () => document.removeEventListener("click", close);
   }, [biensOpen]);
+
+  useEffect(() => {
+    if (!villesOpen) return;
+    const close = (e: MouseEvent) => {
+      if (villesRef.current && !villesRef.current.contains(e.target as Node)) {
+        setVillesOpen(false);
+      }
+    };
+    document.addEventListener("click", close);
+    return () => document.removeEventListener("click", close);
+  }, [villesOpen]);
 
   useEffect(() => {
     if (!mobileOpen) return;
@@ -194,14 +217,79 @@ export function HomeTopNav() {
               ) : null}
             </div>
 
-            <Link
-              href={ROUTES.villes}
-              className={`${linkBase} ${villesActive ? `${textMain} font-semibold` : textMuted} ${ringHero}`}
-              aria-current={villesActive ? "page" : undefined}
-            >
-              {renderActiveUnderline(villesActive)}
-              <span className={villesActive ? "font-semibold" : ""}>Villes</span>
-            </Link>
+            <div className="relative" ref={villesRef}>
+              <button
+                type="button"
+                className={`${linkBase} flex items-center gap-0.5 ${villesActive || villesOpen ? `${textMain} font-semibold` : textMuted} ${ringHero}`}
+                aria-expanded={villesOpen}
+                aria-haspopup="true"
+                aria-controls="nav-villes-submenu"
+                id="nav-villes-trigger"
+                onClick={() => setVillesOpen((v) => !v)}
+              >
+                {renderActiveUnderline(villesActive)}
+                <span>Villes</span>
+                <span
+                  className={`inline-flex transition-transform duration-200 ${villesOpen ? "rotate-180" : ""}`}
+                >
+                  <MaterialIcon name="expand_more" />
+                </span>
+              </button>
+              {villesOpen ? (
+                <div
+                  id="nav-villes-submenu"
+                  role="menu"
+                  aria-labelledby="nav-villes-trigger"
+                  className={`absolute left-1/2 top-full z-50 mt-2 min-w-60 -translate-x-1/2 rounded-2xl py-2 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.35)] backdrop-blur-xl ${
+                    overHero
+                      ? "border border-white/30 bg-white/15 ring-1 ring-white/20"
+                      : "border border-black/10 bg-white/75 ring-1 ring-primary/8"
+                  }`}
+                >
+                  {TOP_CITY_SLUGS.map((slug) => {
+                    const href = villePath(slug);
+                    const active = isNavActive(pathname, href);
+                    return (
+                      <Link
+                        key={slug}
+                        href={href}
+                        role="menuitem"
+                        className={`block px-4 py-2.5 text-sm font-medium transition-colors ${
+                          overHero
+                            ? active
+                              ? "bg-white/20 text-white"
+                              : "text-white/95 hover:bg-white/15"
+                            : active
+                              ? "bg-primary/8 text-primary"
+                              : "text-on-surface hover:bg-black/5"
+                        }`}
+                        onClick={() => setVillesOpen(false)}
+                      >
+                        {CITY_LABELS[slug]}
+                      </Link>
+                    );
+                  })}
+                  <div
+                    className={`my-2 h-px ${
+                      overHero ? "bg-white/20" : "bg-black/8"
+                    }`}
+                    aria-hidden
+                  />
+                  <Link
+                    href={ROUTES.villes}
+                    role="menuitem"
+                    className={`block px-4 py-2.5 text-sm font-semibold transition-colors ${
+                      overHero
+                        ? "text-white/95 hover:bg-white/15"
+                        : "text-on-surface hover:bg-black/5"
+                    }`}
+                    onClick={() => setVillesOpen(false)}
+                  >
+                    Toutes les destinations
+                  </Link>
+                </div>
+              ) : null}
+            </div>
 
             <Link
               href={ROUTES.blog}

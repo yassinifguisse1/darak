@@ -27,6 +27,8 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const year = new Date().getFullYear();
+
   return (
     <html
       lang="fr"
@@ -43,7 +45,7 @@ export default function RootLayout({
         className="min-h-full bg-background text-on-surface selection:bg-primary selection:text-white"
         suppressHydrationWarning
       >
-        <SiteChrome>{children}</SiteChrome>
+        <SiteChrome year={year}>{children}</SiteChrome>
       </body>
     </html>
   );

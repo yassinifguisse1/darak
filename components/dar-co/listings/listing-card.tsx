@@ -1,11 +1,17 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { Listing } from "@/lib/listings/types";
 import { formatMad } from "@/lib/listings/filter";
 import { MaterialIcon } from "../material-icon";
 
 export function ListingCard({ listing }: { listing: Listing }) {
   return (
-    <article className="group overflow-hidden rounded-xl bg-surface-container-lowest transition-all duration-300 hover:translate-y-[-8px] shadow-[0_4px_20px_-10px_rgba(0,51,49,0.1)]">
+    <article className="group relative overflow-hidden rounded-xl bg-surface-container-lowest transition-all duration-300 hover:translate-y-[-8px] shadow-[0_4px_20px_-10px_rgba(0,51,49,0.1)]">
+      <Link
+        href={`/biens/${listing.id}`}
+        className="absolute inset-0 z-1"
+        aria-label={`Voir le détail de ${listing.title}`}
+      />
       <div className="relative h-[340px] overflow-hidden">
         <Image
           src={listing.image.url}
@@ -29,7 +35,7 @@ export function ListingCard({ listing }: { listing: Listing }) {
         </div>
         <button
           type="button"
-          className="absolute bottom-4 right-4 rounded-full bg-white/20 p-3 text-white backdrop-blur-xl transition-all hover:bg-white hover:text-primary"
+          className="absolute bottom-4 right-4 z-2 rounded-full bg-white/20 p-3 text-white backdrop-blur-xl transition-all hover:bg-white hover:text-primary"
           aria-label="Ajouter aux favoris"
         >
           <span

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MarketingPageLayout } from "@/components/dar-co/marketing-page-layout";
 import { AgadirSalePage } from "@/components/dar-co/cities/agadir-sale-page";
+import { MarrakechPage } from "@/components/dar-co/cities/marrakech-page";
 import {
   CITY_LABELS,
   CITY_SLUGS,
@@ -35,10 +36,14 @@ export async function generateMetadata({
   const title =
     slug === "agadir"
       ? `Propriétés à vendre à ${city} | Dar & Co`
+      : slug === "marrakech"
+        ? `Riads & villas de luxe à ${city} | Dar & Co`
       : `Immobilier de prestige à ${city} | Dar & Co`;
   const description =
     slug === "agadir"
       ? `Découvrez nos propriétés de prestige à vendre à ${city} : villas, penthouses et biens rares. Conseil, visites et accompagnement sur mesure.`
+      : slug === "marrakech"
+        ? `Découvrez nos riads et villas de luxe à ${city} : médina, Palmeraie, Hivernage. Sélection premium, visites et accompagnement sur mesure.`
       : `Villas, riads et propriétés d'exception à ${city}. Dar & Co : sélection, visites et accompagnement sur mesure.`;
 
   return {
@@ -59,6 +64,10 @@ export default async function VillePage({ params }: Props) {
 
   if (slug === "agadir") {
     return <AgadirSalePage />;
+  }
+
+  if (slug === "marrakech") {
+    return <MarrakechPage />;
   }
 
   return (

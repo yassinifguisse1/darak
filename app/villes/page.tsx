@@ -169,9 +169,9 @@ export default function VillesPage() {
           </div>
         </section>
 
-        <section className="pb-12 md:pb-16">
+        {/* <section className="pb-12 md:pb-16">
           <CityQuickSearch />
-        </section>
+        </section> */}
 
         <section className="rounded-3xl bg-surface-container-low px-6 py-14 md:px-10 md:py-18">
           <div className="flex flex-col gap-14">
@@ -315,7 +315,7 @@ export default function VillesPage() {
             </div>
           </div>
         </section>
-
+{/* 
         <section className="pb-10">
           <div className="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5 md:p-10">
             <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
@@ -347,7 +347,7 @@ export default function VillesPage() {
               </div>
             </div>
           </div>
-        </section>
+        </section> */}
       </div>
 
       <script
