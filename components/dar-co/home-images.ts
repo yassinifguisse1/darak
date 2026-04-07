@@ -14,8 +14,6 @@ export const DAR_CO_HOME_IMAGES = {
     "https://lh3.googleusercontent.com/aida-public/AB6AXuDovi7WQmix-Xgt9kcsuatJDt1NrwM_deaXFl3WIo0Z3sV24tpENjeOJ6amNzGmJmzcdVw9G9d27GEB6wTkKzdlFZgrn2PdkwSrEeshEad_btJ61JFRddMtqTD52KJo_rDwO4MkW0kxbjc1mKh2hBggJICkdpiFWHjFU3h_3gO5f2e7iVqK3h33OOfS9QapN4NLqwIAtpvaFq0RaEtDYTVqNaIPtlqI5lwEbbndGsKor6V-IeBz7Yg1-eQMrLtOLi3rjrKlhiVpBfM",
   cityRabat:
     "https://lh3.googleusercontent.com/aida-public/AB6AXuDd59v6A2-1-MDVoWz5ArcVN47WwaCZHjHzjzXhq_tLQ0Z1QDzM04yY0CK2QSEaVBUL-6UqRP3BnNDl5RDBl4hun9sACZpMlIeKMVu90qMpF_Ym2IbpKAH_PbBudBwIatbybbPjV9qMbppQL7RlkfpwQvKWLz7qC_E8K2l-DbyoZdaIy5XJWOD0cIjzIecAFf86Vq7JJe1wr8uhLEs9ZBxqSWt-lViDbDl0TEHXfFARiS3ZWQME-ZU1-vsULLFGCsdo-sUY2qtfGyE",
-  whyUs:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuCWCijwt2km4BFKESUDPq_rGzRDOj_i5tuaoD3aF-WVizXUuozhk4GDaXbQXG2tFUGvKedMeFMnrGC3W7HYK7CtKrSXEIKvGkYMz5RrRwQrx_8K1B_ZPtt_wwruHv6ztVzBXT8oZYIuSQ-YGgKolwl81YXdxrHtd_eMW1AblAPZRj_t4Wlq1dre-QFQFQsZZ79hXnuvYeIQE_RQA_Fmw4B08q7oeC8kk51_KSzoooyt0B0HqxsBXp64CX0uHzJU_iOBka0_30u1ypk",
-  ctaPool:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuD-ePRG2nj80ancJmI_cCgRuPZgM_4YVfBjysLcX6ps9ZV66fNtVsg2mUZROb_9lRyEt3e3BKUHdbIcefotS7vAEm0V1NtzlDfpEHIiiMv-qVCzpnC2R99CzxFWgs8tKr33WZXu2UrZ-EsTmQHjbXnQxTusue3E7nVs8MPPNEWPAX5GyFysbPCey1XmaqTh81P8HDD-1a7nE1M6U1lGhigEhz50nomId5WS_LC4l04RcAF8353VVMg1-_9b1Engo22UbqIxU0jGNbc",
+  whyUs: "/images/moroccan-real-estate-agent-client-meeting-office.webp",
+  ctaPool: "/images/luxury-villa-morocco-pool-mountain-view.webp",
 } as const;

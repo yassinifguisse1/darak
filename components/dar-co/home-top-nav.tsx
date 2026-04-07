@@ -23,6 +23,8 @@ const BIENS_CHILDREN = [
 
 const TOP_CITY_SLUGS = CITY_SLUGS.slice(0, 5);
 
+const HERO_NAV_PATHS = [ROUTES.home, villePath("marrakech"), villePath("agadir")] as const;
+
 export function HomeTopNav() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
@@ -50,8 +52,8 @@ function HomeTopNavInner({
   const [mobileBiensOpen, setMobileBiensOpen] = useState(false);
   const biensRef = useRef<HTMLDivElement>(null);
   const villesRef = useRef<HTMLDivElement>(null);
-  /** White-on-glass chrome only on the home hero; inner pages use dark text on light backgrounds. */
-  const overHero = !scrolled && pathname === ROUTES.home;
+  /** White-on-glass chrome only over hero sections (home + selected city pages). */
+  const overHero = !scrolled && HERO_NAV_PATHS.includes(pathname as (typeof HERO_NAV_PATHS)[number]);
 
   useEffect(() => {
     if (!biensOpen) return;

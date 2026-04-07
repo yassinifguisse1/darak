@@ -7,7 +7,7 @@ import { ROUTES } from "@/lib/routes";
 import { ListingCard } from "@/components/dar-co/listings/listing-card";
 
 const HERO = {
-  url: "https://lh3.googleusercontent.com/aida-public/AB6AXuAkZaC1Hf3u9olnPt_ITfn9md-z4fjDQxnQG0V0ePi9foZ985V_0punU9B7YZXYCAYfS61fq2qZTBIweInHQ1oN4-WbET1CgUO92VrwGb0HtQGXfTcFTuY77yIhD-jIubf7CqbZzO87Dr3tN7-vvKi6nPTfFvXwg4QK_v7EzcTqqPvEQD-YQUME2e4vWODAbLlMk7OiXNEQKUfBgKRlM8hloRq93qNU3z_MAc2-cLJrLUEc2Ee1BDefzIQMJnOH3kr8G0mZ2xV92EU",
+  url: "/images/koutoubia-mosque-marrakech-morocco-golden-hour.webp",
   alt: "Patio d’un riad de luxe à Marrakech, bassin émeraude et murs ocre",
 };
 

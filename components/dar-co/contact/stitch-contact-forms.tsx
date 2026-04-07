@@ -3,6 +3,12 @@
 import { useId, useMemo, useState } from "react";
 import { MaterialIcon } from "@/components/dar-co/material-icon";
 
+const FIELD_CLASS =
+  "w-full rounded-lg border border-black/10 bg-white px-4 py-3 text-sm font-semibold text-on-surface outline-none placeholder:text-outline/70 transition-all focus:border-primary/25 focus:ring-2 focus:ring-primary/20 disabled:opacity-60";
+
+const TEXTAREA_CLASS =
+  "w-full rounded-lg border border-black/10 bg-white px-4 py-3 text-sm font-semibold text-on-surface outline-none placeholder:text-outline/70 transition-all focus:border-primary/25 focus:ring-2 focus:ring-primary/20 disabled:opacity-60";
+
 type BasePayload = {
   website?: string; // honeypot
 };
@@ -193,9 +199,10 @@ export function StitchContactForms() {
                 value={buy.fullName}
                 onChange={(e) => setBuy((s) => ({ ...s, fullName: e.target.value }))}
                 disabled={disabled}
-                className="w-full rounded-lg bg-surface-container-highest px-4 py-3 border-none outline-none transition-all focus:bg-surface-container-lowest focus:ring-1 focus:ring-surface-tint disabled:opacity-60"
+                className={FIELD_CLASS}
                 type="text"
                 autoComplete="name"
+                placeholder="Votre nom"
               />
             </div>
 
@@ -213,7 +220,7 @@ export function StitchContactForms() {
                   setBuy((s) => ({ ...s, budget: e.target.value as BuyPayload["budget"] }))
                 }
                 disabled={disabled}
-                className="w-full rounded-lg bg-surface-container-highest px-4 py-3 border-none outline-none transition-all focus:bg-surface-container-lowest focus:ring-1 focus:ring-surface-tint disabled:opacity-60"
+                className={FIELD_CLASS}
               >
                 <option value="500k-1m">500k€ - 1M€</option>
                 <option value="1m-3m">1M€ - 3M€</option>
@@ -300,7 +307,7 @@ export function StitchContactForms() {
                 }
                 disabled={disabled}
                 placeholder="Riad, Villa, Palais..."
-                className="w-full rounded-lg bg-surface-container-highest px-4 py-3 border-none outline-none transition-all focus:bg-surface-container-lowest focus:ring-1 focus:ring-surface-tint disabled:opacity-60"
+                className={FIELD_CLASS}
                 type="text"
               />
             </div>
@@ -317,8 +324,9 @@ export function StitchContactForms() {
                 value={sell.location}
                 onChange={(e) => setSell((s) => ({ ...s, location: e.target.value }))}
                 disabled={disabled}
-                className="w-full rounded-lg bg-surface-container-highest px-4 py-3 border-none outline-none transition-all focus:bg-surface-container-lowest focus:ring-1 focus:ring-surface-tint disabled:opacity-60"
+                className={FIELD_CLASS}
                 type="text"
+                placeholder="Quartier, ville…"
               />
             </div>
 
@@ -335,7 +343,8 @@ export function StitchContactForms() {
                 onChange={(e) => setSell((s) => ({ ...s, message: e.target.value }))}
                 disabled={disabled}
                 rows={3}
-                className="w-full rounded-lg bg-surface-container-highest px-4 py-3 border-none outline-none transition-all focus:bg-surface-container-lowest focus:ring-1 focus:ring-surface-tint disabled:opacity-60"
+                className={TEXTAREA_CLASS}
+                placeholder="Décrivez votre bien (surface, état, titre, délai…)"
               />
             </div>
 
@@ -386,9 +395,10 @@ export function StitchContactForms() {
                 value={press.subject}
                 onChange={(e) => setPress((s) => ({ ...s, subject: e.target.value }))}
                 disabled={disabled}
-                className="w-full rounded-lg bg-surface-container-highest px-4 py-3 border-none outline-none transition-all focus:bg-surface-container-lowest focus:ring-1 focus:ring-surface-tint disabled:opacity-60"
+                className={FIELD_CLASS}
                 type="text"
                 aria-invalid={Boolean(pressValidation.subject)}
+                placeholder="Objet de votre demande"
               />
             </div>
 
@@ -404,9 +414,10 @@ export function StitchContactForms() {
                 value={press.email}
                 onChange={(e) => setPress((s) => ({ ...s, email: e.target.value }))}
                 disabled={disabled}
-                className="w-full rounded-lg bg-surface-container-highest px-4 py-3 border-none outline-none transition-all focus:bg-surface-container-lowest focus:ring-1 focus:ring-surface-tint disabled:opacity-60"
+                className={FIELD_CLASS}
                 type="email"
                 aria-invalid={Boolean(pressValidation.email)}
+                placeholder="vous@exemple.com"
               />
             </div>
 
@@ -423,8 +434,9 @@ export function StitchContactForms() {
                 onChange={(e) => setPress((s) => ({ ...s, message: e.target.value }))}
                 disabled={disabled}
                 rows={3}
-                className="w-full rounded-lg bg-surface-container-highest px-4 py-3 border-none outline-none transition-all focus:bg-surface-container-lowest focus:ring-1 focus:ring-surface-tint disabled:opacity-60"
+                className={TEXTAREA_CLASS}
                 aria-invalid={Boolean(pressValidation.message)}
+                placeholder="Votre message"
               />
             </div>
 

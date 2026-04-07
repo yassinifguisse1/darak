@@ -2,6 +2,15 @@ import Image from "next/image";
 import { DAR_CO_HOME_IMAGES } from "./home-images";
 import { MaterialIcon } from "./material-icon";
 
+const WHY_US_IMAGE = {
+  title: "Moroccan Real Estate Agent Meeting Client in Modern Office",
+  alt: "Moroccan real estate agent and client shaking hands in a modern office during a property meeting",
+  caption:
+    "Real estate agent and client shaking hands after a successful property meeting in Morocco.",
+  description:
+    "This image shows a professional real estate meeting in Morocco, with a real estate agent and client shaking hands in a modern office environment. It is ideal for SEO content related to real estate in Morocco, property consulting, buying property, real estate agencies, investment services and professional business meetings.",
+} as const;
+
 const FEATURES = [
   {
     icon: "verified_user",
@@ -51,13 +60,20 @@ export function HomeWhyUsSection() {
           </div>
         </div>
         <div className="relative lg:w-1/2">
-          <Image
-            src={DAR_CO_HOME_IMAGES.whyUs}
-            alt="Service premium Dar &amp; Co"
-            width={800}
-            height={600}
-            className="relative z-10 rounded-[3rem] shadow-2xl"
-          />
+          <figure className="relative z-10 m-0">
+            <Image
+              src={DAR_CO_HOME_IMAGES.whyUs}
+              alt={WHY_US_IMAGE.alt}
+              title={WHY_US_IMAGE.title}
+              width={700}
+              height={600}
+              className="rounded-[3rem] shadow-2xl"
+              sizes="(min-width: 1024px) 50vw, 100vw"
+            />
+            <figcaption className="sr-only">
+              {WHY_US_IMAGE.caption} {WHY_US_IMAGE.description}
+            </figcaption>
+          </figure>
           <div className="absolute -bottom-10 -right-10 z-0 h-64 w-64 rounded-full bg-secondary-container/30 blur-3xl" />
         </div>
       </div>

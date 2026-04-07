@@ -7,42 +7,78 @@ import { AgadirSaleListings } from "./agadir-sale-listings";
 import { formatMad } from "@/lib/listings/filter";
 
 const HERO = {
-  url: "/images/agadir-marina-morocco-hill-view.webp",
+  url: "/images/agadir-beach-morocco-hill-view.webp",
   alt: "Agadir Marina in Morocco with Hill View and Waterfront Buildings",
 };
 
 const INSIDE = {
-  url: "https://lh3.googleusercontent.com/aida-public/AB6AXuAmpm3liCT9dwn733T3o8yaL_p6fl40P5QDOVf13hr9bZPiYppUcLXv4AgUoqWT1u9oTXts1h-53gwWpW5WJ4me0YNygPfj1i6djvNj-4DN5TNvP64O8CicRCzOuEQIV_w1oczFymC4B5pC9llBTECuNwiTpXSqQaeVhslw8fErsHW-7lROy9KkiLB_ug_atX8dCvt4ovIx7TUcAMkP3o-xT2UHdtxwy9p8GY9WgaQ7lsXRngQptWiLLvxb4SBZ_Z2Z5TGylA8TqzY",
-  alt: "Intérieur minimaliste d'un riad moderne à Agadir avec bassin",
-};
+  url: "/images/traditional-moroccan-blue-door-arched-facade.webp",
+  title: "Traditional Moroccan Blue Door and Arched Facade",
+  alt: "Traditional Moroccan building facade with a large blue arched door, beige walls and clear blue sky",
+  caption: "Traditional Moroccan facade with a blue arched door and warm beige walls.",
+  description:
+    "This image shows a traditional Moroccan architectural facade with a large blue arched door, textured beige walls and decorative details under a bright blue sky. It is ideal for SEO content related to Moroccan architecture, traditional Moroccan doors, medina design, heritage buildings and cultural tourism in Morocco.",
+} as const;
 
 const COAST = {
-  url: "https://lh3.googleusercontent.com/aida-public/AB6AXuA8hCDqMvcD6EyFO2xidh3X6H4u7fmftXqS6BbCVQjzHGYdQ1wbSM_gZ86gi2TIq-LG3xlD6Gw9eQ53CWy3PHxusdjViMp8jQTPsNPknIfeY87jR3Vn9_b9Yq7UoyOoQpMBdayx4FQzVnU1HDMlNoVW_g7tco1bKgQLEaLbVUHSq_U4NRBZS6FJ9-DEQZQMzUDM28C6Q5DKcOlJpzb0D2Jn-CFUiTpfBDW_y7Ao0rMC8TikvyMrD9Q8Rpp_TkTYXv-GvKHzhJE5vY4",
-  alt: "Côte d'Agadir à l'heure dorée, plage et panorama",
-};
+  url: "/images/minimal-moroccan-architecture-curve-blue-sky.webp",
+  title: "Minimal Moroccan Architecture Detail Against Blue Sky",
+  alt: "Minimal Moroccan architectural detail with a curved beige wall against a clear blue sky",
+  caption: "Minimal Moroccan architectural curve set against a clear blue sky.",
+  description:
+    "This image shows a minimal Moroccan architectural detail with a smooth beige curve and a clear blue sky background. It is ideal for SEO content related to Moroccan architecture, minimalist design, traditional wall forms, Moroccan aesthetics and clean visual branding inspired by Morocco.",
+} as const;
 
 const NEIGHBORHOODS = [
   {
-    title: "La Marina",
-    description:
-      "Vie waterfront, gastronomie, boutiques — un accès direct à l’Atlantique.",
-    url: "https://lh3.googleusercontent.com/aida-public/AB6AXuALFWgsF3i3oDUvhOA1b9KmJTBrtQ1SGdMZXH0YwQerDgpLcTGo1sIG1uZJl74jgmCNAvQv5TgUlY-b5RUOhLKwxTnMGtODpfSCh8TNsqRadDzFoM8YUBXoCEaYBE0PJ94Qed2DGH_MN1iYeWgdHzIrJM5N-fhnRAK_Q7lt_9tjMtRSd3DQzAsh9FBsTX_XDf_aD1V58m0cA5i47xAnry7RYsgExModSk9yJjjgvxuIQ0yAow0oxKl-9Khqzam2tkzrejuYbyAfsuo",
-    alt: "Yachts et front de mer à la Marina d'Agadir",
-  },
-  {
-    title: "Agadir Oufella",
-    description:
-      "Patrimoine et panoramas : propriétés dominantes sur la baie, vues spectaculaires.",
-    url: "https://lh3.googleusercontent.com/aida-public/AB6AXuCNo6sg5prOUbBWflbY8UgHkRx9ynsvHxBOONQhhpoGh6E-F4CAKb7OQkedVKuVuNjYRLs72Cem993WGqpkQtMkXTARtsBP3qPDlrOlvRAfLb4ak28T0fmGel6MsTUXsgsxq9V0LgJfKnRMFwGqBTWal3Nfz1t6DQ4UWY2SW8HpN1vTuVCg1yAxyL_n7XcODI3DpM0iLGdoOSA-6681_VNz2x-XozHJeK1hDLpTX30G56BG-dq8MFLmKV7gy59_S0b79Ewq6Od604A",
-    alt: "Forteresse d'Agadir Oufella illuminée",
-  },
-  {
     title: "Taghazout Bay",
     description:
-      "Luxe boho : surf, resorts éco-premium et villas privées en surplomb de l’océan.",
-    url: "https://lh3.googleusercontent.com/aida-public/AB6AXuCGvy5vbb6HWF053Dj7csgYFtzuiUR4bpZtphnIhqlZKOMDLyhhDu0gWrFPdNaUV2njnjsuNLn9s4UJ9xKUNapDF2S4mo73fChlUUYDlwezPBg8In0ZsmBWkpzm7nccybn0u58PdLgrBe9shJnmUQQDLku_hby-waXmxHnMMPpg38S6IjgmPMO6-XeB8Pg4f-A59M5F8hnE9HI3usEIxYhEQDmXzQcUxi0ef9sTerPV3cpthO6IOYfTzr6gD6e60aYhuBQjgjn3Ewk",
-    alt: "Taghazout, surf et village côtier",
+      "Luxury boho: surf, eco-premium resorts and private villas overlooking the ocean.",
+    url: "/images/taghazout-bay-beachfront-resort-sunset-morocco.webp",
+    titleMeta: "Taghazout Bay Beachfront Resort at Sunset in Morocco",
+    alt: "View of Taghazout Bay in Morocco with a modern beachfront resort, palm trees and ocean sunset",
+    caption:
+      "Taghazout Bay beachfront resort with ocean views, palm-lined terraces and sunset light.",
+    descriptionMeta:
+      "This image shows Taghazout Bay in Morocco with a modern beachfront resort, landscaped outdoor spaces, palm trees and sunset views over the Atlantic Ocean. It is ideal for SEO content related to Taghazout Bay, luxury resorts in Morocco, beachfront hotels, coastal tourism, holiday stays and oceanfront lifestyle destinations.",
   },
+  {
+    title: "Agadir bay",
+    description:
+      "Heritage and panoramic views: dominant properties on the bay, spectacular views.",
+    url: "/images/agadir-bay-palm-promenade-modern-buildings.webp",
+    alt: "Agadir Bay Promenade with Modern Buildings in Morocco",
+    titleMeta: "Agadir Bay Promenade with Modern Buildings in Morocco",
+    caption:
+      "Agadir Bay promenade with palm trees, landscaped green space and modern architecture.",
+    descriptionMeta:
+      "This image shows the Agadir Bay area in Morocco with the Agadir Bay sign, palm-lined promenade, landscaped green lawn and modern buildings in the background. It is ideal for SEO content related to Agadir Bay, real estate in Agadir, modern developments in Morocco, coastal lifestyle, tourism and urban projects in Agadir.",
+  },
+  {
+    title: "Marina",
+    description:
+      "Luxe marina : hôtels haut de gamme, villas privées et espaces de loisirs.",
+    url: "/images/agadir-marina-morocco-hill-view.webp",
+    alt: "Agadir Marina with Luxury Resort Buildings and Ocean Views in Morocco",
+    titleMeta: "Agadir Marina Luxury Resort at Sunset in Morocco",
+    caption:
+      "Agadir marina luxury resort with ocean views, palm-lined terraces and sunset light.",
+    descriptionMeta:
+      "This image shows Agadir Marina in Morocco with a luxury resort, landscaped outdoor spaces, palm trees and sunset views over the Atlantic Ocean. It is ideal for SEO content related to Agadir Marina, luxury resorts in Morocco, beachfront hotels, coastal tourism, holiday stays and oceanfront lifestyle destinations.",
+  },
+  {
+    title: "Imi Ouaddar",
+    description:
+      "Luxury beach resort : surf, eco-resorts and private villas overlooking the ocean.",
+    url: "/images/imi-ouaddar-beachfront-resort-morocco.webp",
+    alt: "View of Imi Ouaddar in Morocco with beachfront resort buildings, palm trees and people enjoying the water",
+    titleMeta: "Imi Ouaddar Beachfront Resort at Sunset in Morocco",
+    caption:
+      "Imi Ouaddar beachfront scene with coastal resort buildings and seaside activity in Morocco.",
+    descriptionMeta:
+      "This image shows Imi Ouaddar in Morocco with beachfront resort-style buildings, palm trees, sandy shore and people enjoying the water along the coast. It is ideal for SEO content related to Imi Ouaddar, beach resorts in Morocco, coastal tourism, seaside stays, holiday destinations and oceanfront lifestyle.",
+  }
+  
 ] as const;
 
 export function AgadirSalePage() {
@@ -248,28 +284,40 @@ export function AgadirSalePage() {
 
           <div className="relative md:col-span-7">
             <div className="relative z-10 aspect-4/5 overflow-hidden rounded-2xl bg-surface-container-low shadow-[0_22px_70px_-40px_rgba(0,51,49,0.6)] md:translate-x-4">
-              <Image
-                src={INSIDE.url}
-                alt={INSIDE.alt}
-                fill
-                sizes="(min-width: 1024px) 720px, 100vw"
-                className="object-cover"
-              />
+              <figure className="m-0">
+                <Image
+                  src={INSIDE.url}
+                  alt={INSIDE.alt}
+                  title={INSIDE.title}
+                  fill
+                  sizes="(min-width: 1024px) 720px, 100vw"
+                  className="object-cover"
+                />
+                <figcaption className="sr-only">
+                  {INSIDE.caption} {INSIDE.description}
+                </figcaption>
+              </figure>
             </div>
             <div className="absolute -bottom-10 -left-10 z-0 aspect-square w-2/3 overflow-hidden rounded-2xl bg-primary-container opacity-95">
-              <Image
-                src={COAST.url}
-                alt={COAST.alt}
-                fill
-                sizes="(min-width: 1024px) 520px, 100vw"
-                className="object-cover opacity-85"
-              />
+              <figure className="m-0">
+                <Image
+                  src={COAST.url}
+                  alt={COAST.alt}
+                  title={COAST.title}
+                  fill
+                  sizes="(min-width: 1024px) 520px, 100vw"
+                  className="object-cover opacity-85"
+                />
+                <figcaption className="sr-only">
+                  {COAST.caption} {COAST.description}
+                </figcaption>
+              </figure>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="bg-surface-container-low py-18 md:py-24">
+      {/* <section className="bg-surface-container-low py-18 md:py-24">
         <div className="mx-auto max-w-screen-2xl px-5 md:px-10 lg:px-12">
           <div className="mb-10 flex flex-col gap-6 md:mb-14 md:flex-row md:items-end md:justify-between">
             <div>
@@ -318,8 +366,99 @@ export function AgadirSalePage() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
+ <section className="py-18 md:py-24">
+        <div className="mx-auto max-w-screen-2xl px-5 md:px-10 lg:px-12">
+          <div className="mb-12">
+            <h2 className="font-headline text-3xl font-extrabold text-primary md:text-5xl">
+              Les quartiers
+            </h2>
+            <p className="mt-3 max-w-xl text-on-surface-variant">
+              Des atmosphères distinctes, une seule ville. Trouvez le rythme qui
+              correspond à votre style de vie.
+            </p>
+          </div>
 
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-12 md:gap-8 md:h-[700px]">
+            <div className="group relative overflow-hidden rounded-4xl md:col-span-8 md:row-span-1">
+              <figure className="m-0">
+                <Image
+                  src={NEIGHBORHOODS[0].url}
+                  alt={NEIGHBORHOODS[0].alt}
+                  title={"titleMeta" in NEIGHBORHOODS[0] ? NEIGHBORHOODS[0].titleMeta : undefined}
+                  fill
+                  sizes="(min-width: 1024px) 1100px, 100vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                {"caption" in NEIGHBORHOODS[0] && "descriptionMeta" in NEIGHBORHOODS[0] ? (
+                  <figcaption className="sr-only">
+                    {NEIGHBORHOODS[0].caption} {NEIGHBORHOODS[0].descriptionMeta}
+                  </figcaption>
+                ) : null}
+              </figure>
+              <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
+              <div className="absolute bottom-8 left-8">
+                <h3 className="font-headline text-3xl font-extrabold text-white md:text-4xl">
+                  {NEIGHBORHOODS[0].title}
+                </h3>
+                <p className="mt-2 max-w-md text-white/80">
+                  {NEIGHBORHOODS[0].description}
+                </p>
+              </div>
+            </div>
+            <div className="group relative overflow-hidden rounded-4xl md:col-span-4">
+              <Image
+                src={NEIGHBORHOODS[1].url}
+                alt={NEIGHBORHOODS[1].alt}
+                fill
+                sizes="(min-width: 1024px) 520px, 100vw"
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
+              <div className="absolute bottom-8 left-8">
+                <h3 className="font-headline text-2xl font-extrabold text-white md:text-3xl">
+                  {NEIGHBORHOODS[1].title}
+                </h3>
+                <p className="mt-2 text-white/80">{NEIGHBORHOODS[1].description}</p>
+              </div>
+            </div>
+            <div className="group relative overflow-hidden rounded-4xl md:col-span-4">
+              <Image
+                src={NEIGHBORHOODS[2].url}
+                alt={NEIGHBORHOODS[2].alt}
+                fill
+                sizes="(min-width: 1024px) 520px, 100vw"
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
+              <div className="absolute bottom-8 left-8">
+                <h3 className="font-headline text-2xl font-extrabold text-white md:text-3xl">
+                  {NEIGHBORHOODS[2].title}
+                </h3>
+                <p className="mt-2 text-white/80">{NEIGHBORHOODS[2].description}</p>
+              </div>
+            </div>
+            <div className="group relative overflow-hidden rounded-4xl md:col-span-8">
+              <Image
+                src={NEIGHBORHOODS[3].url}
+                alt={NEIGHBORHOODS[3].alt}
+                fill
+                sizes="(min-width: 1024px) 1100px, 100vw"
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
+              <div className="absolute bottom-8 left-8">
+                <h3 className="font-headline text-3xl font-extrabold text-white md:text-4xl">
+                  {NEIGHBORHOODS[3].title}
+                </h3>
+                <p className="mt-2 max-w-md text-white/80">
+                  {NEIGHBORHOODS[3].description}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
       <div className="mx-auto max-w-screen-2xl px-5 md:px-10 lg:px-12">
         <AgadirSaleListings listings={agadirSale} />
         <div className="pb-22 text-center">

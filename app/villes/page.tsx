@@ -36,8 +36,8 @@ const CITY_CARDS: Record<CitySlug, CityCard> = {
     tagline:
       "Le cœur battant du royaume : riads historiques, villas de la Palmeraie et adresses ultra-prisées.",
     image: {
-      url: "https://lh3.googleusercontent.com/aida-public/AB6AXuBOmoX8--TU4gFGB4Nby5A3Eq8MU9GDkZHGrtaj92bwnZg5Y9CBvVfgOo1U5IB4Q1UaUH_XJPkrEvKwvascqv4J-yEl84sLDO7RDGWYRLDx0jWR44JagowZGWtHiG4ANR6JP6h4i-a1XBUr6uyIa8dkgEV-ywgFwSrWGH3S_X_c51RHQX9hNykMSKJt2-V_sqoG6iaq5Tu4rdM-xhBi0sQRCKhSkVqaqFvvKYzT0R_zDUvKDlf8Ph0lbVEqCjvC0GK2rLNp26gMx3w",
-      alt: "Vue panoramique de Marrakech au coucher du soleil",
+      url: "/images/marrakech-medina-sunset-mosque-view.webp",
+      alt: "Marrakech Medina Sunset View with Mosque Minaret",
     },
   },
   agadir: {
@@ -46,8 +46,8 @@ const CITY_CARDS: Record<CitySlug, CityCard> = {
     tagline:
       "La douceur Atlantique : villas contemporaines, vues mer et art de vivre au soleil.",
     image: {
-      url: "https://lh3.googleusercontent.com/aida-public/AB6AXuDVemcM1RMNKdnFzDkbnKjrhFuHZDJ2Q1-Md-uvvIfvnd8p03HTSwMnenYU9ad61VuqcicG4cLuzj8nZHNSGN_-mfIG6bhmhiksCCrUUbBtStkvHLT-mfPYEc_4t1gIv4AvZMdZANI6nPOgMnjjor1RTZeTFR-ARLA_VMQyHJ6a1C1uy1sOFH33DUKDeaUNtZs3KC0PIQyKGtiadvMtnxE0zG2IY6UC6VCyL_Lb3o9N4JyOl22b3a3f6Yow7Zc7XhK4NnXxVZc_9G0",
-      alt: "Côte d'Agadir, plage et océan Atlantique",
+      url: "/images/agadir-beach-morocco-hill-view.webp",
+      alt: "Agadir Beach in Morocco with Hill View and Waterfront Buildings",
     },
   },
   casablanca: {
