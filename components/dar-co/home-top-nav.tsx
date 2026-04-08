@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import {
   CITY_LABELS,
   CITY_SLUGS,
@@ -23,7 +24,8 @@ const BIENS_CHILDREN = [
 
 const TOP_CITY_SLUGS = CITY_SLUGS.slice(0, 5);
 
-const HERO_NAV_PATHS = [ROUTES.home, villePath("marrakech"), villePath("agadir")] as const;
+const HERO_NAV_PATHS = [ROUTES.home, villePath("marrakech"), villePath("agadir") ] as const;
+const SUBMIT_PROPERTY_HREF = `/sign-in?next=${encodeURIComponent(ROUTES.vendreVotreBien)}`;
 
 export function HomeTopNav() {
   const pathname = usePathname();
@@ -116,7 +118,7 @@ function HomeTopNavInner({
   return (
     <nav
       aria-label="Navigation principale"
-      className={`fixed top-0 z-50 flex h-18 w-full items-center justify-between px-5 transition-[background-color,box-shadow,backdrop-filter] duration-300 ease-out md:grid md:grid-cols-[1fr_auto_1fr] md:px-10 lg:h-20 lg:px-12 ${
+      className={`fixed top-0 z-50 flex h-18 w-full items-center justify-between px-5 pt-[env(safe-area-inset-top)] transition-[background-color,box-shadow,backdrop-filter] duration-300 ease-out md:grid md:grid-cols-[1fr_auto_1fr] md:px-10 lg:h-20 lg:px-12 ${
         scrolled || mobileOpen
           ? "bg-white/95 shadow-[0_1px_0_rgba(0,0,0,0.06),0_8px_24px_rgba(0,51,49,0.06)] backdrop-blur-md"
           : "bg-transparent backdrop-blur-none"
@@ -125,7 +127,13 @@ function HomeTopNavInner({
       <div className="flex min-w-0 items-center gap-2">
         <button
           type="button"
-          className={`rounded-lg p-2 md:hidden ${mobileOpen ? "text-black" : overHero ? "text-white" : "text-black"}`}
+          className={`rounded-xl p-2.5 md:hidden ring-1 transition-colors ${
+            mobileOpen
+              ? "text-black bg-black/5 ring-black/10"
+              : overHero
+                ? "text-white bg-white/10 ring-white/20 hover:bg-white/15 [text-shadow:0_2px_10px_rgba(0,0,0,0.6)]"
+                : "text-black bg-black/3 ring-black/10 hover:bg-black/6"
+          }`}
           aria-expanded={mobileOpen}
           aria-controls="mobile-nav-panel"
           aria-label={mobileOpen ? "Fermer le menu" : "Ouvrir le menu"}
@@ -327,8 +335,31 @@ function HomeTopNavInner({
           <MaterialIcon name="language" />
           <span className="font-semibold">FR</span>
         </div>
+        <button
+          type="button"
+          className={`inline-flex items-center justify-center gap-1 rounded-full px-3 py-2 text-xs font-bold tracking-wide transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 sm:hidden ${
+            mobileOpen || !overHero
+              ? "bg-black/3 text-black ring-1 ring-black/10 focus-visible:ring-primary focus-visible:ring-offset-white"
+              : "bg-white/10 text-white ring-1 ring-white/20 backdrop-blur-md focus-visible:ring-white/80 focus-visible:ring-offset-transparent"
+          }`}
+          aria-label="Langue : Français"
+        >
+          <MaterialIcon name="language" />
+          <span>FR</span>
+        </button>
         <Link
-          href={ROUTES.vendreVotreBien}
+          href={SUBMIT_PROPERTY_HREF}
+          className={`inline-flex items-center justify-center rounded-full p-2 transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 sm:hidden ${
+            mobileOpen || !overHero
+              ? "bg-primary text-on-primary focus-visible:ring-primary focus-visible:ring-offset-white"
+              : "bg-white/15 text-white backdrop-blur-md focus-visible:ring-white/80 focus-visible:ring-offset-transparent"
+          }`}
+          aria-label="Soumettre votre bien"
+        >
+          <MaterialIcon name="sell" />
+        </Link>
+        <Link
+          href={SUBMIT_PROPERTY_HREF}
           className="hidden rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-on-primary shadow-[0_4px_14px_rgba(0,51,49,0.35)] transition-all hover:opacity-95 hover:shadow-[0_6px_20px_rgba(0,51,49,0.4)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 sm:inline-flex sm:items-center sm:justify-center"
         >
           Soumettre votre bien
@@ -347,107 +378,113 @@ function HomeTopNavInner({
       </div>
 
       {/* Mobile drawer */}
-      {mobileOpen ? (
-        <>
-          <button
-            type="button"
-            className="fixed inset-0 z-40 bg-black/40 md:hidden"
-            aria-label="Fermer le menu"
-            onClick={closeMobile}
-          />
-          <div
-            id="mobile-nav-panel"
-            className="fixed inset-y-0 left-0 z-50 flex w-[min(100%,20rem)] flex-col border-r border-black/10 bg-white shadow-2xl md:hidden"
-          >
-            <div className="flex items-center justify-between border-b border-black/8 px-4 py-4">
-              <span className="font-headline text-lg font-bold text-primary">
-                Menu
-              </span>
+      {mobileOpen && typeof document !== "undefined"
+        ? createPortal(
+            <>
               <button
                 type="button"
-                className="rounded-lg p-2 text-primary"
-                aria-label="Fermer"
+                className="fixed inset-0 z-9998 bg-black/40 md:hidden"
+                aria-label="Fermer le menu"
                 onClick={closeMobile}
+              />
+              <div
+                id="mobile-nav-panel"
+                className="fixed inset-y-0 left-0 z-9999 flex w-[min(100%,20rem)] flex-col border-r border-black/10 bg-white shadow-2xl md:hidden"
               >
-                <MaterialIcon name="close" />
-              </button>
-            </div>
-            <nav className="flex flex-1 flex-col gap-1 overflow-y-auto p-3" aria-label="Mobile">
-              <Link
-                href={ROUTES.home}
-                className="rounded-xl px-4 py-3 text-sm font-semibold text-primary hover:bg-surface-container-low"
-                onClick={closeMobile}
-              >
-                Accueil
-              </Link>
-              <div className="rounded-xl">
-                <button
-                  type="button"
-                  className="flex w-full items-center justify-between px-4 py-3 text-left text-sm font-semibold text-primary hover:bg-surface-container-low"
-                  aria-expanded={mobileBiensOpen}
-                  onClick={() => setMobileBiensOpen((v) => !v)}
-                >
-                  Biens
-                  <span
-                    className={`inline-flex transition-transform duration-200 ${mobileBiensOpen ? "rotate-180" : ""}`}
-                  >
-                    <MaterialIcon name="expand_more" />
+                <div className="flex items-center justify-between border-b border-black/8 px-4 py-4">
+                  <span className="font-headline text-lg font-bold text-primary">
+                    Menu
                   </span>
-                </button>
-                {mobileBiensOpen ? (
-                  <div className="border-l-2 border-primary/20 pl-3 ml-4 mb-2 flex flex-col gap-0.5">
-                    {BIENS_CHILDREN.map((item) => (
-                      <Link
-                        key={item.href}
-                        href={item.href}
-                        className="rounded-lg px-3 py-2 text-sm text-outline hover:bg-surface-container-low hover:text-primary"
-                        onClick={closeMobile}
+                  <button
+                    type="button"
+                    className="rounded-lg p-2 text-primary"
+                    aria-label="Fermer"
+                    onClick={closeMobile}
+                  >
+                    <MaterialIcon name="close" />
+                  </button>
+                </div>
+                <nav
+                  className="flex flex-1 flex-col gap-1 overflow-y-auto p-3"
+                  aria-label="Mobile"
+                >
+                  <Link
+                    href={ROUTES.home}
+                    className="rounded-xl px-4 py-3 text-sm font-semibold text-primary hover:bg-surface-container-low"
+                    onClick={closeMobile}
+                  >
+                    Accueil
+                  </Link>
+                  <div className="rounded-xl">
+                    <button
+                      type="button"
+                      className="flex w-full items-center justify-between px-4 py-3 text-left text-sm font-semibold text-primary hover:bg-surface-container-low"
+                      aria-expanded={mobileBiensOpen}
+                      onClick={() => setMobileBiensOpen((v) => !v)}
+                    >
+                      Biens
+                      <span
+                        className={`inline-flex transition-transform duration-200 ${mobileBiensOpen ? "rotate-180" : ""}`}
                       >
-                        {item.label}
-                      </Link>
-                    ))}
+                        <MaterialIcon name="expand_more" />
+                      </span>
+                    </button>
+                    {mobileBiensOpen ? (
+                      <div className="border-l-2 border-primary/20 pl-3 ml-4 mb-2 flex flex-col gap-0.5">
+                        {BIENS_CHILDREN.map((item) => (
+                          <Link
+                            key={item.href}
+                            href={item.href}
+                            className="rounded-lg px-3 py-2 text-sm text-outline hover:bg-surface-container-low hover:text-primary"
+                            onClick={closeMobile}
+                          >
+                            {item.label}
+                          </Link>
+                        ))}
+                      </div>
+                    ) : null}
                   </div>
-                ) : null}
+                  <Link
+                    href={ROUTES.villes}
+                    className="rounded-xl px-4 py-3 text-sm font-semibold text-primary hover:bg-surface-container-low"
+                    onClick={closeMobile}
+                  >
+                    Villes
+                  </Link>
+                  <Link
+                    href={ROUTES.blog}
+                    className="rounded-xl px-4 py-3 text-sm font-semibold text-primary hover:bg-surface-container-low"
+                    onClick={closeMobile}
+                  >
+                    Blog
+                  </Link>
+                  <Link
+                    href={ROUTES.pourquoiNousChoisir}
+                    className="rounded-xl px-4 py-3 text-sm font-semibold text-primary hover:bg-surface-container-low"
+                    onClick={closeMobile}
+                  >
+                    Pourquoi nous choisir
+                  </Link>
+                  <Link
+                    href={ROUTES.contact}
+                    className="rounded-xl px-4 py-3 text-sm font-semibold text-primary hover:bg-surface-container-low"
+                    onClick={closeMobile}
+                  >
+                    Contact
+                  </Link>
+                  <Link
+                    href={SUBMIT_PROPERTY_HREF}
+                    className="mx-2 mt-2 rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-on-primary"
+                    onClick={closeMobile}
+                  >
+                    Soumettre votre bien
+                  </Link>
+                </nav>
               </div>
-              <Link
-                href={ROUTES.villes}
-                className="rounded-xl px-4 py-3 text-sm font-semibold text-primary hover:bg-surface-container-low"
-                onClick={closeMobile}
-              >
-                Villes
-              </Link>
-              <Link
-                href={ROUTES.blog}
-                className="rounded-xl px-4 py-3 text-sm font-semibold text-primary hover:bg-surface-container-low"
-                onClick={closeMobile}
-              >
-                Blog
-              </Link>
-              <Link
-                href={ROUTES.pourquoiNousChoisir}
-                className="rounded-xl px-4 py-3 text-sm font-semibold text-primary hover:bg-surface-container-low"
-                onClick={closeMobile}
-              >
-                Pourquoi nous choisir
-              </Link>
-              <Link
-                href={ROUTES.contact}
-                className="rounded-xl px-4 py-3 text-sm font-semibold text-primary hover:bg-surface-container-low"
-                onClick={closeMobile}
-              >
-                Contact
-              </Link>
-              <Link
-                href={ROUTES.vendreVotreBien}
-                className="mx-2 mt-2 rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-on-primary"
-                onClick={closeMobile}
-              >
-                Soumettre votre bien
-              </Link>
-            </nav>
-          </div>
-        </>
-      ) : null}
+            </>,
+            document.body,
+          )
+        : null}
     </nav>
   );
 }

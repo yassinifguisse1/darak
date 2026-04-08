@@ -1,8 +1,32 @@
+"use client";
+
 import Image from "next/image";
+import { useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
+import { ROUTES } from "@/lib/routes";
 import { DAR_CO_HOME_IMAGES } from "./home-images";
 import { MaterialIcon } from "./material-icon";
 
 export function HomeHeroSection() {
+  const router = useRouter();
+  const [transaction, setTransaction] = useState<"vente" | "location">("vente");
+  const [city, setCity] = useState("Marrakech");
+  const [type, setType] = useState("Riad");
+
+  const typeParam = useMemo(() => {
+    if (type === "Villa de Luxe") return "Villa";
+    return type;
+  }, [type]);
+
+  const onSearch = () => {
+    const base = transaction === "vente" ? ROUTES.aVendre : ROUTES.aLouer;
+    const qs = new URLSearchParams();
+    if (city) qs.set("city", city);
+    if (typeParam) qs.set("type", typeParam);
+    const url = qs.toString() ? `${base}?${qs.toString()}` : base;
+    router.push(url);
+  };
+
   return (
     <section className="relative flex min-h-[70dvh] items-center px-6 pb-24 pt-20 md:min-h-[78vh] md:px-12 md:pb-28 lg:min-h-[82vh] lg:pb-32">
       <div className="absolute inset-0 z-0">
@@ -27,9 +51,15 @@ export function HomeHeroSection() {
               <label className="text-[10px] font-bold uppercase tracking-wider text-outline">
                 Transaction
               </label>
-              <select className="cursor-pointer border-none bg-transparent p-0 font-bold text-primary focus:ring-0">
-                <option>Acheter</option>
-                <option>Louer</option>
+              <select
+                value={transaction}
+                onChange={(e) =>
+                  setTransaction(e.target.value === "location" ? "location" : "vente")
+                }
+                className="cursor-pointer border-none bg-transparent p-0 font-bold text-primary focus:ring-0"
+              >
+                <option value="vente">Acheter</option>
+                <option value="location">Louer</option>
               </select>
             </div>
           </div>
@@ -38,11 +68,15 @@ export function HomeHeroSection() {
               <label className="text-[10px] font-bold uppercase tracking-wider text-outline">
                 Ville
               </label>
-              <select className="cursor-pointer border-none bg-transparent p-0 font-bold text-primary focus:ring-0">
-                <option>Marrakech</option>
-                <option>Casablanca</option>
-                <option>Tanger</option>
-                <option>Agadir</option>
+              <select
+                value={city}
+                onChange={(e) => setCity(e.target.value)}
+                className="cursor-pointer border-none bg-transparent p-0 font-bold text-primary focus:ring-0"
+              >
+                <option value="Marrakech">Marrakech</option>
+                <option value="Casablanca">Casablanca</option>
+                <option value="Tanger">Tanger</option>
+                <option value="Agadir">Agadir</option>
               </select>
             </div>
           </div>
@@ -51,17 +85,22 @@ export function HomeHeroSection() {
               <label className="text-[10px] font-bold uppercase tracking-wider text-outline">
                 Type
               </label>
-              <select className="cursor-pointer border-none bg-transparent p-0 font-bold text-primary focus:ring-0">
-                <option>Riad</option>
-                <option>Villa de Luxe</option>
-                <option>Appartement</option>
-                <option>Terrain</option>
+              <select
+                value={type}
+                onChange={(e) => setType(e.target.value)}
+                className="cursor-pointer border-none bg-transparent p-0 font-bold text-primary focus:ring-0"
+              >
+                <option value="Riad">Riad</option>
+                <option value="Villa de Luxe">Villa de Luxe</option>
+                <option value="Appartement">Appartement</option>
+                <option value="Terrain">Terrain</option>
               </select>
             </div>
           </div>
           <button
             type="button"
             className="flex h-14 w-full items-center justify-center gap-2 rounded-full bg-primary px-10 font-bold text-on-primary transition-transform hover:scale-[1.02] md:w-auto"
+            onClick={onSearch}
           >
             <MaterialIcon name="search" />
             Rechercher

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#e2e2e5",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "secondary-fixed": "#ffdea5",
+                    "on-surface-variant": "#3f4948",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f9f9fc",
+                    "inverse-primary": "#95d1ce",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#f0f0f3",
+                    "surface-tint": "#2a6865",
+                    "primary-container": "#004b49",
+                    "on-primary-fixed-variant": "#084f4d",
+                    "surface-container-low": "#f3f3f6",
+                    "outline-variant": "#bfc8c7",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#4b4133",
+                    "on-tertiary-fixed-variant": "#4f4537",
+                    "surface-variant": "#e2e2e5",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#fed488",
+                    "primary": "#003331",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#342b1e",
+                    "on-tertiary-container": "#bbad9b",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-background": "#1a1c1e",
+                    "surface-container-high": "#e8e8ea",
+                    "tertiary-fixed-dim": "#d3c4b1",
+                    "on-secondary-container": "#785a1a",
+                    "background": "#f9f9fc",
+                    "on-tertiary-fixed": "#221a0e",
+                    "surface-bright": "#f9f9fc",
+                    "tertiary-fixed": "#f0e0cc",
+                    "surface-dim": "#dadadc",
+                    "primary-fixed-dim": "#95d1ce",
+                    "secondary-fixed-dim": "#e9c176",
+                    "primary-fixed": "#b1eeea",
+                    "on-secondary-fixed": "#261900",
+                    "on-primary-container": "#7ebab7",
+                    "on-primary-fixed": "#00201f",
+                    "on-surface": "#1a1c1e",
+                    "outline": "#707978",
+                    "secondary": "#775a19",
+                    "inverse-surface": "#2f3133",
+                    "surface-container": "#eeeef0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface flex min-h-screen">
+<!-- SideNavBar (Authority: JSON & Design System) -->
+<aside class="hidden md:flex flex-col py-8 pl-4 h-screen w-64 bg-emerald-50 dark:bg-neutral-900 font-jakarta tracking-wide text-sm">
+<div class="mb-10 pl-4">
+<span class="text-lg font-black text-emerald-900 dark:text-emerald-50">Owner Portal</span>
+<p class="text-[10px] uppercase tracking-widest text-emerald-800/60 dark:text-emerald-200/60 font-bold">Premium Tier</p>
+</div>
+<nav class="flex-1 space-y-2">
+<!-- Active State: My Properties -->
+<a class="flex items-center gap-3 py-3 px-4 text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-all duration-300 ease-out-expo active:scale-98" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 py-3 px-4 bg-emerald-900 text-white rounded-r-full mr-4 ease-out-expo active:scale-98" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">domain</span>
+<span>My Properties</span>
+</a>
+<a class="flex items-center gap-3 py-3 px-4 text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-all duration-300 ease-out-expo active:scale-98" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span>Analytics</span>
+</a>
+<a class="flex items-center gap-3 py-3 px-4 text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-all duration-300 ease-out-expo active:scale-98" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span>Messages</span>
+</a>
+</nav>
+<div class="mt-auto space-y-2">
+<a class="flex items-center gap-3 py-3 px-4 text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-all duration-300 ease-out-expo active:scale-98" href="#">
+<span class="material-symbols-outlined">help</span>
+<span>Support</span>
+</a>
+<a class="flex items-center gap-3 py-3 px-4 text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-all duration-300 ease-out-expo active:scale-98" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<main class="flex-1 flex flex-col min-h-screen relative overflow-hidden">
+<!-- TopNavBar (Authority: JSON & Design System) -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-8 h-20 bg-white/60 dark:bg-emerald-950/60 backdrop-blur-md font-manrope tracking-tight">
+<div class="flex items-center gap-6">
+<span class="text-xl font-bold tracking-tighter text-emerald-900 dark:text-emerald-50">Majorelle Estate</span>
+<div class="hidden md:flex items-center gap-4 border-l border-emerald-900/10 pl-6">
+<span class="text-emerald-900 font-semibold border-b-2 border-emerald-900">List Your Estate</span>
+<span class="text-emerald-700/60 text-sm">Step 1 of 5: Basic Info</span>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-emerald-900 transition-colors duration-300 cursor-pointer">notifications</span>
+<span class="material-symbols-outlined text-emerald-900 transition-colors duration-300 cursor-pointer">settings</span>
+</div>
+<img alt="Owner Profile Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="close-up portrait of a professional man in a tailored suit with a warm and confident expression against a neutral studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCO9EqDT1e-v8mciF2H6CBu_rV9VwOdoKFeveuFX2K_lmydHpxsLer9IgDhLlH4-pyoYpCoaXtBeJVhMe8FyZUtNMeWrfvptoeTcvKEUChxADzYO1PEO0oKkY6OqUK7lFSiNthzzn9ervPbD74Jdk81ppM5TUQXi74LZuZGro93sYjxoJdgLziLBGekpRRwAXnTvylsxz8OUemQEJEJIYNuFdIZkISwInI32IER0XVaxUBU80-hjm17F1DpYtCzHANenat608F7Uk"/>
+</div>
+</header>
+<!-- Content Canvas -->
+<div class="pt-32 pb-20 px-4 md:px-12 max-w-6xl mx-auto w-full">
+<!-- Stepper Component -->
+<div class="mb-12">
+<div class="flex items-center justify-between relative">
+<div class="absolute top-1/2 left-0 w-full h-[2px] bg-surface-container-highest -z-10"></div>
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold shadow-lg">1</div>
+<span class="text-xs font-bold text-primary">Basic Info</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">2</div>
+<span class="text-xs font-medium text-on-surface-variant">Details</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">3</div>
+<span class="text-xs font-medium text-on-surface-variant">Amenities</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">4</div>
+<span class="text-xs font-medium text-on-surface-variant">Media</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">5</div>
+<span class="text-xs font-medium text-on-surface-variant">Review</span>
+</div>
+</div>
+</div>
+<!-- Form Content: Asymmetric Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Column: Form Details -->
+<div class="lg:col-span-7 space-y-12">
+<section class="bg-surface-container-low p-8 rounded-xl">
+<h2 class="text-2xl font-bold text-primary mb-8 tracking-tight">Core Information</h2>
+<div class="space-y-6">
+<div>
+<label class="block text-sm font-semibold text-primary mb-2">Property Title</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl h-14 px-4 focus:ring-1 focus:ring-surface-tint focus:bg-surface-container-lowest transition-all" placeholder="e.g. Modern Villa with Infinity Pool" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-semibold text-primary mb-2">Listing Type</label>
+<select class="w-full bg-surface-container-highest border-none rounded-xl h-14 px-4 focus:ring-1 focus:ring-surface-tint">
+<option>Sale</option>
+<option>Rent</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-semibold text-primary mb-2">Property Type</label>
+<select class="w-full bg-surface-container-highest border-none rounded-xl h-14 px-4 focus:ring-1 focus:ring-surface-tint">
+<option>Villa</option>
+<option>Riad</option>
+<option>Apartment</option>
+<option>Penthouse</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-4">
+<div class="col-span-2">
+<label class="block text-sm font-semibold text-primary mb-2">Price</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl h-14 px-4 focus:ring-1 focus:ring-surface-tint" placeholder="Enter amount" type="number"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-primary mb-2">Currency</label>
+<select class="w-full bg-surface-container-highest border-none rounded-xl h-14 px-4 focus:ring-1 focus:ring-surface-tint">
+<option>MAD</option>
+<option>USD</option>
+<option>EUR</option>
+</select>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-highest/50 rounded-xl">
+<span class="font-medium text-primary">Is the price negotiable?</span>
+<div class="flex gap-2">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary text-sm font-bold">Yes</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-bold">No</button>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface-container-low p-8 rounded-xl">
+<h2 class="text-2xl font-bold text-primary mb-8 tracking-tight">Location Details</h2>
+<div class="space-y-6">
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-semibold text-primary mb-2">City</label>
+<select class="w-full bg-surface-container-highest border-none rounded-xl h-14 px-4 focus:ring-1 focus:ring-surface-tint">
+<option>Marrakech</option>
+<option>Casablanca</option>
+<option>Agadir</option>
+<option>Tangier</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-semibold text-primary mb-2">Neighborhood</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl h-14 px-4 focus:ring-1 focus:ring-surface-tint" placeholder="e.g. Hivernage" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-primary mb-2">Exact Address</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl h-14 px-4 focus:ring-1 focus:ring-surface-tint" placeholder="Street name and number" type="text"/>
+</div>
+<div class="flex items-center gap-3">
+<input class="w-5 h-5 rounded border-none text-primary focus:ring-primary bg-surface-container-highest" id="hide_address" type="checkbox"/>
+<label class="text-sm font-medium text-primary/80" for="hide_address">Hide exact address from public listings</label>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Map & Contextual Image -->
+<div class="lg:col-span-5 space-y-8">
+<!-- Map Component -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm h-[400px] flex flex-col">
+<div class="p-4 bg-white/80 backdrop-blur-sm border-b border-surface-container-highest">
+<span class="text-xs font-bold text-primary uppercase tracking-widest">Pin Location</span>
+</div>
+<div class="flex-1 relative group">
+<img alt="Map location for property" class="w-full h-full object-cover" data-alt="a minimalist stylized map of Marrakech with soft pastel tones, showing streets and blocks with a single elegant gold pin marker" data-location="Marrakech" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBMxWPqjoC2Qre3VjJ5cR29vgDQLqxpqqpFlXwj0UDuPgTFNrHvS2C2yMFPskk1fx4qJCVAARAuRLJJSjz3fuuTT6EKCSnr8XBkuyNyM3LUTdxIjn9yq9IffIu37q-qzRmyZHeXACnBQIyZOa6lFM5_fiIruilHROZzXC0BS6rwefvKoTkuDKVLAQHwoSG_Fh3vT4jccps-QlQOPhuQWpMRbAtUf9CazlZqJEhtsGuJ_Zwd9j1shtPdMrKbXoUrNgpLEhdt63v4yg"/>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none">
+<span class="material-symbols-outlined text-secondary text-5xl drop-shadow-lg" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+<!-- Editorial Decoration (Asymmetric touch) -->
+<div class="relative pt-12">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary-container/20 -z-10 rounded-full blur-3xl"></div>
+<div class="bg-primary p-8 rounded-xl text-on-primary">
+<h3 class="text-xl font-bold mb-4">Listing Tip</h3>
+<p class="text-on-primary/80 text-sm leading-relaxed">
+                                High-end listings with precise locations receive 45% more qualified inquiries. Ensure your pin is exactly over the main entrance.
+                            </p>
+</div>
+<img alt="Luxury Moroccan Decor" class="rounded-xl w-3/4 -mt-12 ml-auto shadow-2xl relative z-10 border-4 border-surface-container-lowest" data-alt="luxurious interior detail of a modern Moroccan riad featuring carved plaster walls, soft warm ambient lighting, and elegant silk textiles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHp1xSVN4CGKeQVux7G4DtHPv7imv0B0ArHNjYT9tu6qwLsj65FVnzC-DKJqEgTqxHPXoUWqTNhp8kYtAfr7QMK9_wDBxB9sRkOkX7526oBKs3dC3LqP9eClBkJSrBfz4jeuDJae-wcrSD6wwIZbB0x1wWJag2D0dJ8_DSlbQVjXHfO2NQHeh-KHHzPK_4rY_SvAOJGlV9PwfHCC4lgRApsiu2NRaRWhD5uQzjTgaNZijyu8czxkpt441TZ8Uu6i5mXtA3mnGLPj4"/>
+</div>
+</div>
+</div>
+<!-- Sticky Footer Actions (Design System Hierarchy) -->
+<div class="mt-16 flex items-center justify-between border-t border-surface-container-highest pt-8">
+<button class="px-8 py-3 rounded-full text-primary font-bold text-sm flex items-center gap-2 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">save</span>
+                    Save Draft
+                </button>
+<button class="px-10 py-4 rounded-full bg-primary text-on-primary font-bold text-md flex items-center gap-3 shadow-xl hover:scale-105 transition-transform">
+                    Next: Property Details
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</main>
+<!-- FAB Suppression (Per Rule): Not rendered on task-focused screens -->
+</body></html>

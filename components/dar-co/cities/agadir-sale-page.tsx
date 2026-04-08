@@ -206,6 +206,7 @@ export function AgadirSalePage() {
               <MaterialIcon name="landscape" /> Terrains
             </Link>
           </div>
+          
 
           <div className="mt-8 grid max-w-2xl grid-cols-1 gap-3 sm:grid-cols-3">
             <div className="rounded-2xl border border-white/15 bg-white/8 p-4 text-white backdrop-blur-md">
