@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#e2e2e5",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "secondary-fixed": "#ffdea5",
+                    "on-surface-variant": "#3f4948",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f9f9fc",
+                    "inverse-primary": "#95d1ce",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#f0f0f3",
+                    "surface-tint": "#2a6865",
+                    "primary-container": "#004b49",
+                    "on-primary-fixed-variant": "#084f4d",
+                    "surface-container-low": "#f3f3f6",
+                    "outline-variant": "#bfc8c7",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#4b4133",
+                    "on-tertiary-fixed-variant": "#4f4537",
+                    "surface-variant": "#e2e2e5",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#fed488",
+                    "primary": "#003331",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#342b1e",
+                    "on-tertiary-container": "#bbad9b",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-background": "#1a1c1e",
+                    "surface-container-high": "#e8e8ea",
+                    "tertiary-fixed-dim": "#d3c4b1",
+                    "on-secondary-container": "#785a1a",
+                    "background": "#f9f9fc",
+                    "on-tertiary-fixed": "#221a0e",
+                    "surface-bright": "#f9f9fc",
+                    "tertiary-fixed": "#f0e0cc",
+                    "surface-dim": "#dadadc",
+                    "primary-fixed-dim": "#95d1ce",
+                    "secondary-fixed-dim": "#e9c176",
+                    "primary-fixed": "#b1eeea",
+                    "on-secondary-fixed": "#261900",
+                    "on-primary-container": "#7ebab7",
+                    "on-primary-fixed": "#00201f",
+                    "on-surface": "#1a1c1e",
+                    "outline": "#707978",
+                    "secondary": "#775a19",
+                    "inverse-surface": "#2f3133",
+                    "surface-container": "#eeeef0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .ease-out-expo { transition-timing-function: cubic-bezier(0.19, 1, 0.22, 1); }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/20">
+<div class="flex min-h-screen">
+<!-- SideNavBar Component (Shared Anchor) -->
+<aside class="hidden md:flex flex-col py-8 pl-4 h-screen w-64 bg-emerald-50 dark:bg-neutral-900 sticky top-0">
+<div class="mb-10 px-4">
+<span class="text-lg font-black text-emerald-900 dark:text-emerald-50 tracking-wide font-headline">Owner Portal</span>
+<p class="text-[10px] uppercase tracking-[0.2em] text-emerald-800/60 font-bold mt-1">Premium Tier</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800 dark:text-emerald-200 font-jakarta tracking-wide text-sm hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-emerald-900 text-white rounded-r-full mr-4 font-jakarta tracking-wide text-sm shadow-lg shadow-emerald-900/10" href="#">
+<span class="material-symbols-outlined" data-icon="domain">domain</span>
+<span>My Properties</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800 dark:text-emerald-200 font-jakarta tracking-wide text-sm hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="insights">insights</span>
+<span>Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800 dark:text-emerald-200 font-jakarta tracking-wide text-sm hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span>Messages</span>
+</a>
+</nav>
+<div class="mt-auto pt-8 border-t border-emerald-900/5 mr-4">
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800 dark:text-emerald-200 font-jakarta tracking-wide text-sm hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span>Support</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800 dark:text-emerald-200 font-jakarta tracking-wide text-sm hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 min-w-0 overflow-y-auto pb-20">
+<!-- TopAppBar (Suppressed for focused flow but header remains) -->
+<header class="px-8 md:px-12 pt-10 pb-6 flex justify-between items-end">
+<div class="max-w-2xl">
+<h1 class="text-4xl font-extrabold font-headline text-primary tracking-tight leading-none mb-4">Majorelle Estate</h1>
+<p class="text-on-surface-variant font-medium">Listing Submission: <span class="text-primary font-bold">Step 4 of 5</span></p>
+</div>
+<div class="hidden md:flex items-center gap-3">
+<button class="bg-surface-container-high px-5 py-2.5 rounded-full text-sm font-semibold text-primary hover:bg-surface-container-highest transition-colors duration-200">Save Draft</button>
+<button class="bg-primary text-on-primary px-8 py-2.5 rounded-full text-sm font-semibold shadow-xl shadow-primary/20 hover:scale-105 transition-transform duration-300">Preview</button>
+</div>
+</header>
+<!-- Stepper Progress -->
+<div class="px-8 md:px-12 mb-12">
+<div class="flex items-center gap-2 max-w-4xl">
+<div class="h-1.5 flex-1 rounded-full bg-primary-container/20 overflow-hidden">
+<div class="h-full bg-primary w-[80%] rounded-full"></div>
+</div>
+</div>
+<div class="flex justify-between max-w-4xl mt-4 text-[11px] font-bold uppercase tracking-widest text-primary/40">
+<span>Details</span>
+<span>Location</span>
+<span>Amenities</span>
+<span class="text-primary border-b-2 border-primary pb-1">Media Assets</span>
+<span>Review</span>
+</div>
+</div>
+<!-- Content Grid (Intentional Asymmetry) -->
+<div class="px-8 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-[1600px]">
+<!-- Main Upload & Gallery Section -->
+<div class="lg:col-span-8 space-y-10">
+<!-- Drag & Drop Zone -->
+<section class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary/10 to-secondary/10 rounded-[2rem] blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+<div class="relative bg-surface-container-low border-2 border-dashed border-outline-variant/50 rounded-[2rem] p-12 flex flex-col items-center justify-center text-center transition-all duration-500 hover:border-primary/40 group-hover:bg-white/50 backdrop-blur-sm">
+<div class="w-20 h-20 bg-primary-container/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="cloud_upload">cloud_upload</span>
+</div>
+<h3 class="text-2xl font-bold font-headline text-primary mb-2">Capture the Soul of your Riad</h3>
+<p class="text-on-surface-variant max-w-md mx-auto mb-8 font-medium">Drag and drop high-resolution photos and videos here, or click to browse your library.</p>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-bold shadow-2xl shadow-primary/30 flex items-center gap-3 hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-xl" data-icon="add_photo_alternate">add_photo_alternate</span>
+                                Upload Media
+                            </button>
+<p class="mt-6 text-xs font-bold uppercase tracking-widest text-on-surface-variant/40">Max 50MB per file • JPEG, PNG, MP4</p>
+</div>
+</section>
+<!-- Gallery Grid -->
+<section>
+<div class="flex items-center justify-between mb-8">
+<h4 class="text-xl font-bold font-headline text-primary">Uploaded Assets <span class="ml-2 text-sm font-normal text-on-surface-variant">(6 selected)</span></h4>
+<button class="text-primary font-bold text-sm flex items-center gap-1 hover:underline">
+<span class="material-symbols-outlined text-lg" data-icon="reorder">reorder</span>
+                                Reorder Gallery
+                            </button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Image 1 (Cover) -->
+<div class="group relative aspect-[4/3] rounded-xl overflow-hidden shadow-sm bg-surface-container transition-all duration-500 hover:shadow-2xl hover:-translate-y-1 ring-4 ring-primary">
+<img alt="Lush Moroccan courtyard" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Stunning traditional Moroccan courtyard with intricate tile work, lush palm trees, and a central turquoise pool under warm sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwjMoMiX7kE_ZREy5o3mm956vKKtd1yyd_auNntq8itF0yzNiHK-vkMxjNL-s67B9HuKaqtxkijszpkfQk0mF_BIvLgdYC1HVz7GWL2i8-AA8fh4LN8OLizDQQO78D9Fxwbahw2eOWSH0qEVr3pRR1kRke6s0wkV6Pu24C6qxYQzhbKfG4dIeegygKKUGt0rxwNfLah4kWN_MTq6tdavTx5LlJrFeuaVlXzyh5sI63L-mO1JNBq5mq6NKZ-KHyRIrAxOnVAsGLYXA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute top-3 left-3 bg-primary text-on-primary px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+                                    Cover Photo
+                                </div>
+<div class="absolute bottom-4 right-4 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="w-10 h-10 bg-white/20 backdrop-blur-md text-white rounded-full flex items-center justify-center hover:bg-error transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Image 2 -->
+<div class="group relative aspect-[4/3] rounded-xl overflow-hidden shadow-sm bg-surface-container transition-all duration-500 hover:shadow-2xl hover:-translate-y-1">
+<img alt="Traditional bedroom" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Exquisite bedroom in a riad with hand-carved cedar wood ceilings, rich embroidered textiles, and soft ambient lantern light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBydWvbSEjo1ENJ61BuUof05p0O5iIeJJjcU027t3Yn6ga5xlaaYG8tQnHl3jz9GnpyMbwSxWLyyakei7N4cOws1IQ1N46QB9KDRJAv4nxlWP-vpJYZg12c_3IJfWnDbUqgntD5_wyj9wyEcKiIIGVXuAkb0s5aO5GwlAEV7q2Bww_l-jwyxbDk0SIFCnJWf-CZVX5G0_sfS7iswti_2fEKtvtKgk7vseHNe-u_tNV4zwAirqb5RdRrmpEaLP4Sdl_IkIy3GPgGFec"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="px-4 py-2 bg-white text-primary text-xs font-bold rounded-full hover:bg-secondary hover:text-on-secondary transition-colors">Set as Cover</button>
+<button class="w-10 h-10 bg-white/20 backdrop-blur-md text-white rounded-full flex items-center justify-center hover:bg-error transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Image 3 -->
+<div class="group relative aspect-[4/3] rounded-xl overflow-hidden shadow-sm bg-surface-container transition-all duration-500 hover:shadow-2xl hover:-translate-y-1">
+<img alt="Rooftop terrace view" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Panoramic rooftop terrace view at sunset over the Marrakech Medina with distant Atlas Mountains in soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaZ_kE6ek3n0Y0knaZYANyfvhmIIhBU1m6eTECCGnMw11pjvnmK6EuR-C8yMnkZXKb9LJfgSPlxINejYR-aeZaUX4EWbGyuspMFmgIWDuPfl1gnl4b8qnP9GJa_-vMQocu7lGvD3mQ3Lwd6Vc0ARe_ytAjGLOGIeSyfiukmRsrCsphZ2k5hRW1EQZLK5jhXUDnKLTZualHKvtxg4t7d6QLIIWRGcGJZNzuUloCku4eIIZJXsA2edMulL3mzL9jy4c9I3RD348aHH4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="px-4 py-2 bg-white text-primary text-xs font-bold rounded-full hover:bg-secondary hover:text-on-secondary transition-colors">Set as Cover</button>
+<button class="w-10 h-10 bg-white/20 backdrop-blur-md text-white rounded-full flex items-center justify-center hover:bg-error transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Image 4 -->
+<div class="group relative aspect-[4/3] rounded-xl overflow-hidden shadow-sm bg-surface-container transition-all duration-500 hover:shadow-2xl hover:-translate-y-1">
+<img alt="Dining room details" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Opulent dining area with a long wooden table, silver tagines, and intricate wall niches with decorative pottery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA2_-goboGhADpvQsKbQoGiW9zRQ1HKnaB519yRUlmGH0CW-vUr8vrmcvrspVLPRhZrr9OaNIE4GXfbheZ-9U9zXHCDSPwmF4gBo6NVXfcN2Rl1HCx3fRGP0zGxZF9KSzoH8kww11XQwKbeGq_kWNe2qnYhMJTDwTVpXG0fsW6-46Iy46i27GoOkijCn3Ky3vCg2zl9XrLeMq4JmHh_LC_Z618p1fD0iNHzsTsFfQ9eVgY4BhL0uzvvq9xIE7dL48kSrbnoAulo30"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="px-4 py-2 bg-white text-primary text-xs font-bold rounded-full hover:bg-secondary hover:text-on-secondary transition-colors">Set as Cover</button>
+<button class="w-10 h-10 bg-white/20 backdrop-blur-md text-white rounded-full flex items-center justify-center hover:bg-error transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Image 5 (Video Placeholder) -->
+<div class="group relative aspect-[4/3] rounded-xl overflow-hidden shadow-sm bg-surface-container transition-all duration-500 hover:shadow-2xl hover:-translate-y-1">
+<div class="absolute inset-0 bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-5xl text-primary/40" data-icon="play_circle">play_circle</span>
+</div>
+<img alt="Pool video cover" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Cinematic wide shot of a sparkling marble pool in a courtyard with floating rose petals and soft afternoon light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpAUJLoZ8kwgr8pDLdSUBFckHXd4C6C9jJJ4w3WQhCHNNkFiLuMRXX6IxQeZh_aIqVlRYiY6TzkwBoolnsIUdo53ST2fEP-rwgLTWNlSdGpf1-7-U_PnqGW6Ev6VXc0Y1GNIM799Bd8Q8SeuMEZonLD-HLYouHENRHh8w6IbT0XZr0hmC8vydTchRvZgrINgVvlY1B_nGLpnx5GnU-r-HsB5ybAToH3InPcUJhNugx4ClKldTRR-peeeHdiquyZ1EUxpojLWIu_FI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-40 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-[10px] font-bold text-primary">0:15</div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="px-4 py-2 bg-white text-primary text-xs font-bold rounded-full hover:bg-secondary hover:text-on-secondary transition-colors">Edit Clip</button>
+<button class="w-10 h-10 bg-white/20 backdrop-blur-md text-white rounded-full flex items-center justify-center hover:bg-error transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Add More Placeholder -->
+<button class="aspect-[4/3] rounded-xl border-2 border-dashed border-outline-variant/50 bg-surface-container-low flex flex-col items-center justify-center gap-2 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-3xl text-on-surface-variant/40" data-icon="add_circle">add_circle</span>
+<span class="text-xs font-bold text-on-surface-variant/60 uppercase tracking-widest">Add More</span>
+</button>
+</div>
+</section>
+</div>
+<!-- Quality Guidelines Sidebar -->
+<aside class="lg:col-span-4">
+<div class="sticky top-10 space-y-6">
+<div class="bg-surface-container-high p-8 rounded-[2rem] shadow-sm">
+<h5 class="text-lg font-bold font-headline text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="auto_awesome">auto_awesome</span>
+                                Quality Guidelines
+                            </h5>
+<ul class="space-y-6">
+<li class="flex gap-4">
+<div class="mt-1 w-5 h-5 rounded-full bg-emerald-100 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[12px] text-emerald-800" data-icon="check">check</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary mb-1">Landscape Orientation</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Ensure photos are shot horizontally (16:9) to fit our editorial gallery format perfectly.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="mt-1 w-5 h-5 rounded-full bg-emerald-100 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[12px] text-emerald-800" data-icon="check">check</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary mb-1">High Resolution</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Minimum 2400px on the long edge. Sharp, clear images without visible grain or blur.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="mt-1 w-5 h-5 rounded-full bg-emerald-100 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[12px] text-emerald-800" data-icon="check">check</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary mb-1">The Golden Hour</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Natural light is our best friend. Avoid using flash; aim for soft afternoon sun.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="mt-1 w-5 h-5 rounded-full bg-emerald-100 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[12px] text-emerald-800" data-icon="check">check</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary mb-1">Professional Staging</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Remove personal items. Showcase the architectural details and craft of the riad.</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Sample Card (Reference) -->
+<div class="relative rounded-[2rem] overflow-hidden group">
+<img alt="Photography example" class="w-full aspect-[3/4] object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="High-end editorial interior photograph of a Moroccan archway looking into a bright courtyard with shadow patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYXYYX8upLlwMRFMAKcmRKzL4c8BPxOQ7vyokqBqdayfxLMbzT9TWj_WpfF3AWi3TcYRQH9ctpcj1jDOpzxnaqIKiCrXjSWgIWts0G3efJIYBqEvPa9MwhcKakoqIBmMz948vTpqbUMSQ9DEavQ7R5ntesAAEMwMvlBz4BmPgiLsvSMmmmg6a9hpym5O7erES1Ak2FAOlqG3V1BOttlJDxBJ0jRNOr8gfPtUjNBlNbFD99rb15WO1p8xCeTdyKlQUQenC55DxzDJk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent flex flex-col justify-end p-8">
+<p class="text-white/60 text-[10px] font-bold uppercase tracking-widest mb-2">Our Aesthetic</p>
+<h6 class="text-white text-xl font-bold font-headline mb-4 leading-tight">Authentic. Modern. Timeless.</h6>
+<p class="text-white/80 text-xs italic leading-relaxed">"A great photo doesn't just show a room, it invites you to step inside and feel the cool tile beneath your feet."</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<!-- Sticky Action Bar (Transaction Task Focus) -->
+<footer class="fixed bottom-0 left-0 md:left-64 right-0 bg-white/80 backdrop-blur-xl border-t border-surface-container px-8 py-4 z-40">
+<div class="max-w-[1600px] mx-auto flex items-center justify-between">
+<button class="flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+                        Previous Step
+                    </button>
+<div class="flex items-center gap-4">
+<button class="hidden sm:block text-primary/60 font-bold text-sm hover:text-primary">Save as Draft</button>
+<button class="bg-primary text-on-primary px-10 py-3.5 rounded-full font-bold shadow-xl shadow-primary/20 hover:shadow-2xl hover:scale-105 transition-all duration-300 flex items-center gap-3">
+                            Next: Final Review
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

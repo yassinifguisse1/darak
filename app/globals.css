@@ -57,3 +57,18 @@ h6 {
 .asymmetric-shape {
   clip-path: polygon(10% 0, 100% 0%, 100% 100%, 0% 100%);
 }
+
+@keyframes spEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sp-enter {
+  animation: spEnter 280ms ease-out both;
+}

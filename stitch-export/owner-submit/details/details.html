@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#fed488",
+                    "on-tertiary-container": "#bbad9b",
+                    "surface": "#f9f9fc",
+                    "surface-variant": "#e2e2e5",
+                    "on-secondary-fixed": "#261900",
+                    "tertiary-container": "#4b4133",
+                    "on-surface-variant": "#3f4948",
+                    "surface-container-low": "#f3f3f6",
+                    "outline": "#707978",
+                    "secondary": "#775a19",
+                    "on-secondary-container": "#785a1a",
+                    "on-primary-fixed-variant": "#084f4d",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#95d1ce",
+                    "on-background": "#1a1c1e",
+                    "background": "#f9f9fc",
+                    "surface-dim": "#dadadc",
+                    "surface-bright": "#f9f9fc",
+                    "error": "#ba1a1a",
+                    "primary-container": "#004b49",
+                    "on-surface": "#1a1c1e",
+                    "on-primary-container": "#7ebab7",
+                    "secondary-fixed-dim": "#e9c176",
+                    "primary-fixed-dim": "#95d1ce",
+                    "secondary-fixed": "#ffdea5",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#2a6865",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed-variant": "#4f4537",
+                    "surface-container-high": "#e8e8ea",
+                    "primary": "#003331",
+                    "tertiary-fixed-dim": "#d3c4b1",
+                    "tertiary": "#342b1e",
+                    "primary-fixed": "#b1eeea",
+                    "on-tertiary-fixed": "#221a0e",
+                    "outline-variant": "#bfc8c7",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#2f3133",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "surface-container-highest": "#e2e2e5",
+                    "surface-container": "#eeeef0",
+                    "tertiary-fixed": "#f0e0cc",
+                    "inverse-on-surface": "#f0f0f3",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#00201f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- SideNavBar from Shared Components -->
+<aside class="fixed left-0 top-0 h-full flex flex-col py-8 px-4 bg-emerald-50 dark:bg-emerald-950 w-64 z-40">
+<div class="mb-10 px-4">
+<h1 class="text-xl font-bold text-emerald-900 dark:text-emerald-50">Dar &amp; Co</h1>
+<p class="text-xs text-emerald-800/60 dark:text-emerald-300/60 font-semibold">Broker Portal</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-100/50 dark:hover:bg-emerald-900/50 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-semibold text-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-emerald-100 dark:bg-emerald-900 text-emerald-900 dark:text-emerald-50 rounded-r-full font-bold transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="home_work">home_work</span>
+<span class="font-semibold text-sm">Listings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-100/50 dark:hover:bg-emerald-900/50 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="contact_page">contact_page</span>
+<span class="font-semibold text-sm">Leads</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-100/50 dark:hover:bg-emerald-900/50 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-semibold text-sm">Profile</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-100/50 dark:hover:bg-emerald-900/50 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-semibold text-sm">Settings</span>
+</a>
+</nav>
+<div class="mt-auto px-4">
+<button class="flex items-center gap-3 py-3 text-emerald-800 dark:text-emerald-300 hover:text-emerald-600 transition-colors">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-semibold text-sm">Logout</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 p-8 lg:p-12 max-w-7xl mx-auto">
+<!-- Header & Progress -->
+<header class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="text-4xl font-extrabold tracking-tight text-primary mb-2">Soumettre votre propriété</h2>
+<p class="text-on-surface-variant font-medium">Complétez les détails techniques et les commodités de votre bien.</p>
+</div>
+<div class="w-full md:w-72">
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-bold text-primary">Étape 2 sur 3</span>
+<span class="text-sm font-bold text-primary">66%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[66%] transition-all duration-500"></div>
+</div>
+</div>
+</header>
+<form class="space-y-12 pb-24">
+<!-- Section 1: Détails Techniques (Bento Style Grid) -->
+<section>
+<div class="flex items-center gap-3 mb-8">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="architecture">architecture</span>
+</div>
+<h3 class="text-2xl font-bold">Détails de la propriété</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Square Meters & Land -->
+<div class="md:col-span-2 bg-surface-container-low p-6 rounded-xl flex flex-col justify-between">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-4">Surfaces (m²)</label>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="text-sm font-semibold mb-1">Surface Habitable</p>
+<input class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-12 px-4" placeholder="0" type="number"/>
+</div>
+<div>
+<p class="text-sm font-semibold mb-1">Surface Terrain</p>
+<input class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-12 px-4" placeholder="0" type="number"/>
+</div>
+</div>
+</div>
+<!-- Rooms Stats -->
+<div class="md:col-span-2 bg-surface-container-low p-6 rounded-xl">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-4">Composition</label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<div class="space-y-1">
+<span class="material-symbols-outlined text-secondary" data-icon="bed">bed</span>
+<input class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-10 px-2 text-center" placeholder="Ch." type="number"/>
+</div>
+<div class="space-y-1">
+<span class="material-symbols-outlined text-secondary" data-icon="bathtub">bathtub</span>
+<input class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-10 px-2 text-center" placeholder="SDB" type="number"/>
+</div>
+<div class="space-y-1">
+<span class="material-symbols-outlined text-secondary" data-icon="chair">chair</span>
+<input class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-10 px-2 text-center" placeholder="Sal." type="number"/>
+</div>
+<div class="space-y-1">
+<span class="material-symbols-outlined text-secondary" data-icon="cooking">cooking</span>
+<input class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-10 px-2 text-center" placeholder="Cuis." type="number"/>
+</div>
+</div>
+</div>
+<!-- Additional Details -->
+<div class="md:col-span-1 bg-surface-container-low p-6 rounded-xl space-y-4">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Technique</label>
+<div>
+<p class="text-sm font-semibold mb-1">Étage</p>
+<input class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-12 px-4" placeholder="RDC, 1er..." type="text"/>
+</div>
+<div>
+<p class="text-sm font-semibold mb-1">Parking</p>
+<input class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-12 px-4" placeholder="Places" type="number"/>
+</div>
+</div>
+<div class="md:col-span-1 bg-surface-container-low p-6 rounded-xl space-y-4">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">État &amp; Meubles</label>
+<div class="flex items-center justify-between">
+<span class="text-sm font-semibold">Meublé</span>
+<div class="flex gap-2">
+<button class="px-3 py-1 bg-primary text-white text-xs rounded-full" type="button">Oui</button>
+<button class="px-3 py-1 bg-surface-container-highest text-on-surface text-xs rounded-full" type="button">Non</button>
+</div>
+</div>
+<div>
+<p class="text-sm font-semibold mb-1">Condition</p>
+<select class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-12 px-4">
+<option>Neuf</option>
+<option>Excellent</option>
+<option>Bon état</option>
+<option>À rénover</option>
+</select>
+</div>
+</div>
+<div class="md:col-span-2 bg-surface-container-low p-6 rounded-xl space-y-4">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Juridique &amp; Construction</label>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="text-sm font-semibold mb-1">Statut Titre</p>
+<select class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-12 px-4">
+<option>Melk (Titré)</option>
+<option>VNA (Attestation)</option>
+<option>Réquisition</option>
+<option>Autre</option>
+</select>
+</div>
+<div>
+<p class="text-sm font-semibold mb-1">Année Construction</p>
+<input class="w-full bg-surface-container-highest border-none rounded-lg focus:ring-1 focus:ring-primary h-12 px-4" placeholder="Ex: 2022" type="number"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Commodités (Visual Chips/Checkboxes) -->
+<section>
+<div class="flex items-center gap-3 mb-8">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="pool">pool</span>
+</div>
+<h3 class="text-2xl font-bold">Équipements &amp; Commodités</h3>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<label class="group relative flex items-center gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/10 transition-all cursor-pointer">
+<input class="hidden peer" type="checkbox"/>
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center group-hover:bg-white transition-colors peer-checked:bg-primary peer-checked:text-white text-primary">
+<span class="material-symbols-outlined" data-icon="pool">pool</span>
+</div>
+<span class="font-semibold text-sm peer-checked:text-primary">Piscine</span>
+</label>
+<label class="group relative flex items-center gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/10 transition-all cursor-pointer">
+<input class="hidden peer" type="checkbox"/>
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center group-hover:bg-white transition-colors peer-checked:bg-primary peer-checked:text-white text-primary">
+<span class="material-symbols-outlined" data-icon="park">park</span>
+</div>
+<span class="font-semibold text-sm peer-checked:text-primary">Jardin</span>
+</label>
+<label class="group relative flex items-center gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/10 transition-all cursor-pointer">
+<input class="hidden peer" type="checkbox"/>
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center group-hover:bg-white transition-colors peer-checked:bg-primary peer-checked:text-white text-primary">
+<span class="material-symbols-outlined" data-icon="elevator">elevator</span>
+</div>
+<span class="font-semibold text-sm peer-checked:text-primary">Ascenseur</span>
+</label>
+<label class="group relative flex items-center gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/10 transition-all cursor-pointer">
+<input class="hidden peer" type="checkbox"/>
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center group-hover:bg-white transition-colors peer-checked:bg-primary peer-checked:text-white text-primary">
+<span class="material-symbols-outlined" data-icon="security">security</span>
+</div>
+<span class="font-semibold text-sm peer-checked:text-primary">Sécurité 24/7</span>
+</label>
+<label class="group relative flex items-center gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/10 transition-all cursor-pointer">
+<input class="hidden peer" type="checkbox"/>
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center group-hover:bg-white transition-colors peer-checked:bg-primary peer-checked:text-white text-primary">
+<span class="material-symbols-outlined" data-icon="ac_unit">ac_unit</span>
+</div>
+<span class="font-semibold text-sm peer-checked:text-primary">Climatisation</span>
+</label>
+<label class="group relative flex items-center gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/10 transition-all cursor-pointer">
+<input class="hidden peer" type="checkbox"/>
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center group-hover:bg-white transition-colors peer-checked:bg-primary peer-checked:text-white text-primary">
+<span class="material-symbols-outlined" data-icon="heat_pump">heat_pump</span>
+</div>
+<span class="font-semibold text-sm peer-checked:text-primary">Chauffage</span>
+</label>
+<label class="group relative flex items-center gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/10 transition-all cursor-pointer">
+<input class="hidden peer" type="checkbox"/>
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center group-hover:bg-white transition-colors peer-checked:bg-primary peer-checked:text-white text-primary">
+<span class="material-symbols-outlined" data-icon="waves">waves</span>
+</div>
+<span class="font-semibold text-sm peer-checked:text-primary">Vue Mer</span>
+</label>
+<label class="group relative flex items-center gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-primary-container/10 transition-all cursor-pointer">
+<input class="hidden peer" type="checkbox"/>
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center group-hover:bg-white transition-colors peer-checked:bg-primary peer-checked:text-white text-primary">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+</div>
+<span class="font-semibold text-sm peer-checked:text-primary">Débarras</span>
+</label>
+</div>
+</section>
+<!-- Section 3: Descriptions (Rich Text Placeholder) -->
+<section>
+<div class="flex items-center gap-3 mb-8">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="description">description</span>
+</div>
+<h3 class="text-2xl font-bold">Description</h3>
+</div>
+<div class="space-y-6 max-w-4xl">
+<div>
+<p class="text-sm font-bold text-on-surface mb-2">Résumé court (Slogan publicitaire)</p>
+<input class="w-full bg-surface-container-low border-none rounded-xl focus:ring-1 focus:ring-primary h-14 px-6 font-medium" placeholder="Ex: Magnifique villa moderne avec vue sur l'Atlas" type="text"/>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface mb-2">Description détaillée</p>
+<div class="rounded-xl border-none bg-surface-container-low overflow-hidden">
+<div class="flex items-center gap-4 px-6 py-3 bg-surface-container-high border-b border-white/10">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary" data-icon="format_bold">format_bold</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary" data-icon="format_italic">format_italic</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary" data-icon="format_list_bulleted">format_list_bulleted</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary" data-icon="link">link</span>
+</div>
+<textarea class="w-full bg-transparent border-none focus:ring-0 px-6 py-4 resize-none" placeholder="Racontez l'histoire de votre propriété..." rows="8"></textarea>
+</div>
+</div>
+</div>
+</section>
+<!-- Form Actions -->
+<div class="fixed bottom-0 left-64 right-0 p-6 bg-white/80 backdrop-blur-md border-t border-surface-container-high flex justify-between items-center z-30">
+<button class="flex items-center gap-2 px-8 py-3 rounded-full text-primary font-bold hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+                    Précédent
+                </button>
+<div class="flex items-center gap-4">
+<span class="hidden md:block text-sm text-on-surface-variant font-medium">Vos modifications sont enregistrées automatiquement.</span>
+<button class="flex items-center gap-2 px-12 py-3 bg-primary text-white rounded-full font-bold hover:opacity-90 transition-all scale-100 active:scale-95 shadow-lg shadow-primary/20" type="submit">
+                        Suivant
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</form>
+<!-- Contextual Visual Aid (Floating Sidebar Element) -->
+<div class="hidden xl:block fixed right-12 top-48 w-72">
+<div class="bg-primary text-white p-8 rounded-2xl shadow-2xl relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 w-32 h-32 bg-secondary opacity-20 rounded-full blur-2xl"></div>
+<h4 class="text-xl font-bold mb-4">Conseil Expert</h4>
+<p class="text-on-primary-container leading-relaxed text-sm">
+                    "Les propriétés avec des descriptions détaillées et des photos de haute qualité reçoivent en moyenne 70% plus de demandes de visite au Maroc."
+                </p>
+<div class="mt-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="stars" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="text-xs font-bold tracking-widest uppercase">Premium Dar &amp; Co</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Success Decoration (Decorative element at bottom right) -->
+<div class="fixed bottom-24 right-8 pointer-events-none opacity-10">
+<img class="w-48 grayscale" data-alt="geometric moroccan pattern architectural blueprint lines subtle decorative element" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlQagdKI7AOPMkhhC9vxct-GP3jvDizF9zGrFDu07c2lI_jKpPYKx_OtbJPYql8wdatgRZs0ZhNHSWQIzHW7k6BQAv2DOWkvbqfUlil6Dqwg7ds5GOTWoHm74d8r4QC3X3bPZK60H11UWGvfHwRd2dLDE0tRkzzawF9bnyPfRGcB1Qt5lQBPvucl3lq7RTDaMNQ7ko2s4IIEyx2ja5oQwn1jylXNVdqRiiNBU1t6OscVg-FK-9_1LYjKybLM5l0ibPmg_gRhGo6yk"/>
+</div>
+</body></html>
