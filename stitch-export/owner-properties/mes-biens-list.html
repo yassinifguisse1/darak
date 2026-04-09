@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#342b1e",
+                        "surface-container": "#eeeef0",
+                        "surface-bright": "#f9f9fc",
+                        "on-tertiary-container": "#bbad9b",
+                        "surface-variant": "#e2e2e5",
+                        "inverse-primary": "#95d1ce",
+                        "on-secondary-fixed": "#261900",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#f0e0cc",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#2f3133",
+                        "surface": "#f9f9fc",
+                        "surface-container-high": "#e8e8ea",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#00201f",
+                        "on-tertiary": "#ffffff",
+                        "background": "#f9f9fc",
+                        "secondary-fixed": "#ffdea5",
+                        "primary-fixed": "#b1eeea",
+                        "primary": "#003331",
+                        "inverse-on-surface": "#f0f0f3",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#4b4133",
+                        "secondary-fixed-dim": "#e9c176",
+                        "outline-variant": "#bfc8c7",
+                        "secondary": "#775a19",
+                        "on-surface": "#1a1c1e",
+                        "primary-container": "#004b49",
+                        "on-primary-container": "#7ebab7",
+                        "surface-container-low": "#f3f3f6",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e2e2e5",
+                        "on-tertiary-fixed-variant": "#4f4537",
+                        "on-tertiary-fixed": "#221a0e",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#fed488",
+                        "on-surface-variant": "#3f4948",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#d3c4b1",
+                        "on-secondary-container": "#785a1a",
+                        "outline": "#707978",
+                        "on-primary-fixed-variant": "#084f4d",
+                        "primary-fixed-dim": "#95d1ce",
+                        "surface-tint": "#2a6865",
+                        "on-background": "#1a1c1e",
+                        "surface-dim": "#dadadc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- SideNavBar Component -->
+<aside class="h-screen w-72 left-0 top-0 fixed flex flex-col h-full p-6 bg-slate-50 dark:bg-emerald-950 z-50">
+<div class="mb-10">
+<h1 class="text-lg font-black text-emerald-900 dark:text-white tracking-tighter">Majorelle Estate</h1>
+<p class="text-xs font-medium text-emerald-800/60 dark:text-emerald-100/60 font-manrope">Estate Management</p>
+</div>
+<nav class="flex-grow space-y-2">
+<!-- Dashboard Tab -->
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800/60 dark:text-emerald-100/60 hover:text-emerald-900 dark:hover:text-white hover:bg-emerald-100 dark:hover:bg-emerald-800/50 transition-colors rounded-lg font-manrope font-medium text-sm" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<!-- My Properties Tab (ACTIVE) -->
+<a class="flex items-center gap-3 px-4 py-3 bg-emerald-900 text-white dark:bg-emerald-500 dark:text-emerald-950 rounded-lg font-manrope font-medium text-sm shadow-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">domain</span>
+<span>My Properties</span>
+</a>
+<!-- Financials Tab -->
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800/60 dark:text-emerald-100/60 hover:text-emerald-900 dark:hover:text-white hover:bg-emerald-100 dark:hover:bg-emerald-800/50 transition-colors rounded-lg font-manrope font-medium text-sm" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span>Financials</span>
+</a>
+<!-- Inquiries Tab -->
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800/60 dark:text-emerald-100/60 hover:text-emerald-900 dark:hover:text-white hover:bg-emerald-100 dark:hover:bg-emerald-800/50 transition-colors rounded-lg font-manrope font-medium text-sm" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span>Inquiries</span>
+</a>
+<!-- Documents Tab -->
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-800/60 dark:text-emerald-100/60 hover:text-emerald-900 dark:hover:text-white hover:bg-emerald-100 dark:hover:bg-emerald-800/50 transition-colors rounded-lg font-manrope font-medium text-sm" href="#">
+<span class="material-symbols-outlined">description</span>
+<span>Documents</span>
+</a>
+</nav>
+<div class="mt-auto border-t border-emerald-900/10 pt-6 space-y-2">
+<button class="w-full bg-secondary-container text-on-secondary-container py-3 px-4 rounded-full font-bold text-sm mb-4 hover:opacity-90 transition-opacity">
+                List New Property
+            </button>
+<a class="flex items-center gap-3 px-4 py-2 text-emerald-800/60 dark:text-emerald-100/60 hover:text-emerald-900 dark:hover:text-white font-manrope font-medium text-sm transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<span>Support</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-emerald-800/60 dark:text-emerald-100/60 hover:text-emerald-900 dark:hover:text-white font-manrope font-medium text-sm transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-72 min-h-screen p-12 bg-background">
+<!-- Header Section -->
+<header class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-4xl font-extrabold tracking-tight text-primary mb-2">Mes Propriétés</h2>
+<p class="text-on-surface-variant font-medium">Gérez votre portefeuille immobilier de prestige</p>
+</div>
+<div class="flex gap-4">
+<div class="flex p-1 bg-surface-container-highest rounded-full">
+<button class="px-6 py-2 rounded-full text-sm font-bold bg-white text-primary shadow-sm">Tout</button>
+<button class="px-6 py-2 rounded-full text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors">Publié</button>
+<button class="px-6 py-2 rounded-full text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors">En révision</button>
+<button class="px-6 py-2 rounded-full text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors">Brouillons</button>
+</div>
+</div>
+</header>
+<!-- Stats Overview (Asymmetric Layout) -->
+<div class="grid grid-cols-12 gap-6 mb-16">
+<div class="col-span-8 bg-surface-container-low rounded-3xl p-8 flex justify-between items-center relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-sm font-bold uppercase tracking-widest text-secondary mb-1">Performance Globale</p>
+<h3 class="text-3xl font-bold text-primary">Croissance du Portefeuille</h3>
+<div class="flex gap-12 mt-6">
+<div>
+<p class="text-3xl font-black text-primary">12</p>
+<p class="text-xs font-semibold text-on-surface-variant">Propriétés actives</p>
+</div>
+<div>
+<p class="text-3xl font-black text-primary">1.2k</p>
+<p class="text-xs font-semibold text-on-surface-variant">Vues ce mois</p>
+</div>
+<div>
+<p class="text-3xl font-black text-primary">45</p>
+<p class="text-xs font-semibold text-on-surface-variant">Inquiries reçues</p>
+</div>
+</div>
+</div>
+<!-- Abstract visual element -->
+<div class="absolute right-0 top-0 w-1/3 h-full bg-gradient-to-l from-secondary/10 to-transparent flex items-center justify-center">
+<span class="material-symbols-outlined text-[120px] text-secondary/20">trending_up</span>
+</div>
+</div>
+<div class="col-span-4 bg-primary rounded-3xl p-8 text-white flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-secondary-fixed text-4xl mb-4">stars</span>
+<h3 class="text-xl font-bold mb-2">Conseil d'Expert</h3>
+<p class="text-emerald-100/70 text-sm leading-relaxed">Les propriétés avec plus de 10 photos professionnelles reçoivent 4x plus de visites.</p>
+</div>
+<button class="text-secondary-fixed text-sm font-bold flex items-center gap-2 hover:translate-x-1 transition-transform">
+                    Optimiser mes annonces <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Properties Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Property Card 1: Published -->
+<div class="group flex flex-col rounded-3xl bg-surface-container-lowest overflow-hidden transition-all duration-300 hover:scale-[1.02]">
+<div class="relative h-64 overflow-hidden">
+<img alt="Villa Majorelle" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="luxury modern riad in marrakech with central pool lush garden and artisanal carved wood details at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtbyR4IqxLK2gW51-CA99b6uA8B8Do5pD5BHxoSLtmnH3m77hrC8oS9xAlMVtrpxKOBqW6-RfM3pwh1Ji1wGzbgMqTMKry7OShAQfb2q45NM3Jv0vJRGGntn9wAzwd1muJyiZLVrI9ABL3pjxzOytED67HuR8uNj1JmaJY4fTmuj7iXqC8mThoFceI4_s0XtrQSNLhEhyKzbUCS4n46YRYMUhuzD1MRDb-ryCiEHiQRdjI5Ai7WL2h1QZrJxSUK0EnZBPyGZKDQiM"/>
+<div class="absolute top-4 left-4">
+<span class="bg-emerald-100 text-emerald-900 px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-tighter">Published</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h4 class="text-xl font-bold text-primary group-hover:text-secondary transition-colors">Villa Jasmine Bloom</h4>
+<p class="text-lg font-black text-primary">€4.2M</p>
+</div>
+<p class="flex items-center gap-1 text-sm text-on-surface-variant mb-6">
+<span class="material-symbols-outlined text-sm">location_on</span> Palmeraie, Marrakech
+                    </p>
+<div class="grid grid-cols-2 gap-4 mb-6 py-4 border-y border-surface-container">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-lg">visibility</span>
+<div>
+<p class="text-xs font-bold text-primary">842</p>
+<p class="text-[10px] text-on-surface-variant uppercase font-bold">Vues</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-lg">chat</span>
+<div>
+<p class="text-xs font-bold text-primary">24</p>
+<p class="text-[10px] text-on-surface-variant uppercase font-bold">Inquiries</p>
+</div>
+</div>
+</div>
+<div class="mt-auto flex gap-3">
+<button class="flex-grow bg-primary text-white py-2 rounded-full text-xs font-bold hover:bg-primary-container transition-colors">Edit Listing</button>
+<button class="p-2 rounded-full border border-outline-variant text-primary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Property Card 2: Needs Changes -->
+<div class="group flex flex-col rounded-3xl bg-surface-container-lowest overflow-hidden transition-all duration-300 hover:scale-[1.02]">
+<div class="relative h-64 overflow-hidden">
+<img alt="Modern Apartment" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 grayscale-[30%]" data-alt="contemporary moroccan apartment with high ceilings large windows overlooking the atlas mountains and minimal interior design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOQR7gtIFgaEACsF4AC1T5cdYEWd-QlPx8VGJouOqUgnh2WQ07nd7Qm02WqLvuCOArleHz7WBm9Ymb8gtCYP2WVlzj4ZY03-vweeWHXjFX-cYSiEUcQG1APXHx7AVFNWyv3AG3ImaH7UcDBReibVUFVi3qzxUvASojGQD5-IQ5dgasX-RgPb47tzvfvVjnqKyU7L-x58mWZh2qsZwKXPZ2S8GRs_Byo0AKrKjPpYch8Cntn6qkzqZRA6tKG2ZyrWBSGD79hWBhNf8"/>
+<div class="absolute top-4 left-4">
+<span class="bg-error-container text-on-error-container px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-tighter">Needs Changes</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h4 class="text-xl font-bold text-primary group-hover:text-secondary transition-colors">Atlas Peak Residence</h4>
+<p class="text-lg font-black text-primary">€850k</p>
+</div>
+<p class="flex items-center gap-1 text-sm text-on-surface-variant mb-6">
+<span class="material-symbols-outlined text-sm">location_on</span> Agdal, Rabat
+                    </p>
+<div class="bg-error-container/20 p-4 rounded-xl mb-6 flex gap-3">
+<span class="material-symbols-outlined text-error text-lg shrink-0">info</span>
+<p class="text-xs text-on-error-container font-medium leading-tight">Veuillez fournir des images de meilleure résolution pour le salon principal.</p>
+</div>
+<div class="mt-auto flex gap-3">
+<button class="flex-grow bg-primary text-white py-2 rounded-full text-xs font-bold hover:bg-primary-container transition-colors">View Feedback</button>
+<button class="flex-grow border border-primary text-primary py-2 rounded-full text-xs font-bold hover:bg-surface-container transition-colors">Edit</button>
+</div>
+</div>
+</div>
+<!-- Property Card 3: Draft -->
+<div class="group flex flex-col rounded-3xl bg-surface-container-lowest overflow-hidden transition-all duration-300 hover:scale-[1.02] border-2 border-dashed border-outline-variant">
+<div class="relative h-64 overflow-hidden bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-6xl text-outline">add_a_photo</span>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-tighter">Draft</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h4 class="text-xl font-bold text-primary italic">Sans titre</h4>
+<p class="text-lg font-black text-primary">—</p>
+</div>
+<p class="flex items-center gap-1 text-sm text-on-surface-variant mb-6">
+<span class="material-symbols-outlined text-sm">location_on</span> Non spécifié
+                    </p>
+<div class="bg-surface-container p-6 rounded-xl mb-6 flex flex-col items-center justify-center text-center">
+<p class="text-xs font-bold text-on-surface-variant mb-2">60% complété</p>
+<div class="w-full h-1.5 bg-white rounded-full overflow-hidden">
+<div class="w-[60%] h-full bg-secondary"></div>
+</div>
+</div>
+<div class="mt-auto">
+<button class="w-full bg-secondary-container text-on-secondary-container py-2 rounded-full text-xs font-bold hover:opacity-90 transition-opacity">Continue Listing</button>
+</div>
+</div>
+</div>
+<!-- Property Card 4: Under Review -->
+<div class="group flex flex-col rounded-3xl bg-surface-container-lowest overflow-hidden transition-all duration-300 hover:scale-[1.02]">
+<div class="relative h-64 overflow-hidden">
+<img alt="Coastal Estate" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="magnificent beachfront villa in tangier with white arches infinity pool and blue mediterranean sea in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvSWCTXw3J_iGv3vxfzQpalFxPhfzsrI3kyUIt81R1xucmqiQ5l6IS_wKF--QUwe97WPBHpGxh0udSkY62hLELflBkSDT6o0yRyqkTMTFenOUGjCUtcUM92pLDf-qrjszSk13CVtX_qkATOlwtasmt9c9pCcjo7h1ead2-G6mbE_tafSmzPKwkSQqBM5MCIZ9xLTOqlzFpsuztTO0eARS1wYpyRQkkOXcn1fdtdP0jjzZE4IFUUSHlfh31kTKcPXvd2aytTvfPGqc"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-tighter">Under Review</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h4 class="text-xl font-bold text-primary group-hover:text-secondary transition-colors">Tanger Med Shores</h4>
+<p class="text-lg font-black text-primary">€2.1M</p>
+</div>
+<p class="flex items-center gap-1 text-sm text-on-surface-variant mb-6">
+<span class="material-symbols-outlined text-sm">location_on</span> Malabata, Tanger
+                    </p>
+<div class="flex items-center gap-3 py-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary animate-pulse">hourglass_bottom</span>
+<p class="text-xs font-medium">Révision finale en cours par notre équipe de curateurs.</p>
+</div>
+<div class="mt-auto flex gap-3">
+<button class="flex-grow bg-surface-container-high text-on-surface-variant py-2 rounded-full text-xs font-bold cursor-not-allowed">Actions suspendues</button>
+</div>
+</div>
+</div>
+<!-- Property Card 5: Sold -->
+<div class="group flex flex-col rounded-3xl bg-surface-container-lowest overflow-hidden transition-all duration-300 hover:scale-[1.02] opacity-75">
+<div class="relative h-64 overflow-hidden">
+<img alt="Casablanca Villa" class="w-full h-full object-cover grayscale transition-transform duration-500 group-hover:scale-110" data-alt="modern brutalist architectural home in casablanca with large concrete planes and desert landscaping at noon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-7Ha8RujqBz9KfYp_jdJW5LZOTnsNEbTX8KFixwNcgH2bjRfVx_RWN5DmSCYJk-MTUR5hMHa5Q4SX-h6f7Z_rquv4k3OYnkE78KAsm9HnjKdwjYsLywee_vecYfw7hLfzyXbTn_M_2b1WCu37Lx-XBadUx5ibtV9o9kPM-dD3mmvPGzNyGgKn9OZdNSH0l-boykFOYXIDXyIv9CCEF_cIkvUlfiuxE2lxSd7G0T7pialJQS_VhGsb7tLd9oZVVd1NrmNYhlJY3cw"/>
+<div class="absolute inset-0 bg-primary/40 flex items-center justify-center">
+<span class="border-2 border-white text-white px-6 py-2 text-xl font-black uppercase tracking-[0.2em] -rotate-12">Vendu</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h4 class="text-xl font-bold text-primary group-hover:text-secondary transition-colors">Modernist Cube</h4>
+<p class="text-lg font-black text-primary">€1.1M</p>
+</div>
+<p class="flex items-center gap-1 text-sm text-on-surface-variant mb-6">
+<span class="material-symbols-outlined text-sm">location_on</span> Anfa, Casablanca
+                    </p>
+<div class="flex items-center justify-between mt-auto">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Transaction complétée le 12/05/23</p>
+<button class="text-primary hover:text-secondary font-bold text-xs">Archives</button>
+</div>
+</div>
+</div>
+<!-- Add New Property Empty State -->
+<button class="group h-full min-h-[450px] border-4 border-dashed border-surface-container hover:border-secondary transition-all rounded-3xl flex flex-col items-center justify-center p-12 text-center bg-surface/50">
+<div class="w-20 h-20 rounded-full bg-surface-container-high flex items-center justify-center mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-on-secondary-container">add_home</span>
+</div>
+<h4 class="text-xl font-bold text-primary mb-2">Ajouter une propriété</h4>
+<p class="text-on-surface-variant text-sm max-w-[200px]">Commencez à lister votre nouvelle propriété de luxe dès aujourd'hui.</p>
+</button>
+</div>
+</main>
+<!-- Contextual FAB (Hidden as per hierarchy rules for focused lists, but logic included for completeness) -->
+<!-- Suppression logic applied: Focused tasks and detail grids typically suppress the global FAB to focus on the cards -->
+</body></html>

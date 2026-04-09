@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
 
 :root {
   --background: #ffffff;
@@ -71,4 +72,169 @@ h6 {
 
 .sp-enter {
   animation: spEnter 280ms ease-out both;
+}
+
+/* Pin on map — drop + ripple when placing */
+@keyframes dar-co-pin-drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-32px) scale(0.55) rotate(-8deg);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(4px) scale(1.08) rotate(2deg);
+  }
+  78% {
+    transform: translateY(-3px) scale(0.97) rotate(0deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes dar-co-pin-pulse-ring {
+  0% {
+    transform: translate(-50%, 50%) scale(0.35);
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate(-50%, 50%) scale(2.75);
+    opacity: 0;
+  }
+}
+
+.dar-co-pin-marker-root {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: auto;
+}
+
+/* Ground halo under the pin tip — small so it reads as one point, not a zone */
+.dar-co-pin-marker-pulse {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  z-index: 0;
+  width: 22px;
+  height: 10px;
+  border-radius: 9999px;
+  background: radial-gradient(
+    ellipse,
+    rgba(254, 212, 136, 0.45) 0%,
+    rgba(0, 51, 49, 0.18) 55%,
+    transparent 72%
+  );
+  transform: translate(-50%, 40%) scale(1);
+  pointer-events: none;
+}
+
+.dar-co-pin-marker-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  filter: drop-shadow(0 6px 14px rgba(0, 51, 49, 0.38));
+}
+
+.dar-co-pin-marker-body svg {
+  display: block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dar-co-pin-marker-root.pin-drop-animate .dar-co-pin-marker-body {
+    animation: dar-co-pin-drop 0.72s cubic-bezier(0.34, 1.4, 0.64, 1) both;
+  }
+
+  .dar-co-pin-marker-root.pin-drop-animate .dar-co-pin-marker-pulse {
+    animation: dar-co-pin-pulse-ring 0.85s ease-out both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dar-co-pin-marker-root.pin-drop-animate .dar-co-pin-marker-body {
+    opacity: 1;
+  }
+}
+
+@keyframes pickPlaceHintPulse {
+  0%,
+  100% {
+    box-shadow:
+      0 10px 25px rgba(0, 51, 49, 0.12),
+      0 0 0 0 rgba(0, 51, 49, 0.18);
+  }
+  50% {
+    box-shadow:
+      0 12px 28px rgba(0, 51, 49, 0.15),
+      0 0 0 10px rgba(0, 51, 49, 0.05);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pick-place-hint {
+    animation: pickPlaceHintPulse 2.4s ease-in-out infinite;
+  }
+}
+
+/* MapLibre — Dar & Co themed controls (mint / gold accents, no stark white/black chrome) */
+.dar-co-map .maplibregl-ctrl-top-right {
+  margin-top: 12px;
+  margin-right: 12px;
+}
+
+.dar-co-map .maplibregl-ctrl-group {
+  background: color-mix(in srgb, var(--color-secondary-container) 55%, var(--color-surface-container-low));
+  border-radius: 8px;
+  box-shadow:
+    0 2px 6px rgba(0, 51, 49, 0.1),
+    0 1px 2px rgba(119, 90, 25, 0.08);
+  border: 1px solid color-mix(in srgb, var(--color-primary) 14%, transparent);
+  overflow: hidden;
+}
+
+.dar-co-map .maplibregl-ctrl-group button {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-primary) 10%, transparent);
+}
+
+.dar-co-map .maplibregl-ctrl-group button:last-child {
+  border-bottom: none;
+}
+
+.dar-co-map .maplibregl-ctrl-group button:hover {
+  background: color-mix(in srgb, var(--color-primary-fixed-dim) 35%, transparent);
+}
+
+.dar-co-map .maplibregl-ctrl-group button + button {
+  border-top: none;
+}
+
+.dar-co-map .maplibregl-ctrl-attrib {
+  background: transparent;
+  font-size: 10px;
+  color: var(--color-on-secondary-container);
+  text-shadow: 0 1px 0 color-mix(in srgb, var(--color-surface-container-low) 85%, transparent);
+}
+
+.dar-co-map .maplibregl-ctrl-attrib a {
+  color: var(--color-primary);
+}
+
+.dar-co-map.maplibregl-map {
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.dar-co-map .dar-co-pitch-toggle .dar-co-pitch-toggle-btn {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: var(--color-primary);
 }
